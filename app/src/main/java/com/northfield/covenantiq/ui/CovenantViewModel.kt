@@ -26,7 +26,6 @@ import com.northfield.covenantiq.domain.model.FineCrossCheckResult
 import com.northfield.covenantiq.domain.model.PropertyBinder
 import com.northfield.covenantiq.domain.model.RuleCategory
 import com.northfield.covenantiq.widget.CovenantDeadlineWidget
-import java.time.LocalDate
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -36,6 +35,7 @@ import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import java.time.LocalDate
 
 enum class CovenantTab {
     RULE_DECK,

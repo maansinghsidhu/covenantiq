@@ -10,10 +10,10 @@ import com.northfield.covenantiq.domain.engine.FineTimelineCalculator
 import com.northfield.covenantiq.domain.model.CcrSection
 import com.northfield.covenantiq.domain.model.ChecklistStep
 import com.northfield.covenantiq.domain.model.ComplianceCase
-import java.io.File
-import java.time.LocalDate
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import java.io.File
+import java.time.LocalDate
 
 class PdfPacketGenerator(private val context: Context) {
 

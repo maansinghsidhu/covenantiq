@@ -17,14 +17,14 @@ import com.northfield.covenantiq.domain.model.ComplianceCaseType
 import com.northfield.covenantiq.domain.model.FineCrossCheckResult
 import com.northfield.covenantiq.domain.model.PropertyBinder
 import com.northfield.covenantiq.domain.model.RuleCategory
-import java.time.LocalDate
-import java.util.UUID
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
+import java.time.LocalDate
+import java.util.UUID
 
 class CovenantRepository(
     private val context: Context,

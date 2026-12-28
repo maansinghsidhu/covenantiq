@@ -139,7 +139,7 @@ class FineCrossExaminerRepository(private val context: Context) {
             )
             appendLine()
             appendLine(
-                "Please confirm in writing that our ${cureDays}-day cure window remains open while we " +
+                "Please confirm in writing that our $cureDays-day cure window remains open while we " +
                     "submit documentation and, if needed, reserve our right to a Board hearing.",
             )
             appendLine()
