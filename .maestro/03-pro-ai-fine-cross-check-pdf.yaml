@@ -29,22 +29,20 @@ appId: com.northfield.covenantiq
     visible:
       id: "card_ai_result"
     timeout: 15000
-- swipe:
-    start: "8%, 78%"
-    end: "8%, 35%"
-- extendedWaitUntil:
-    visible:
+- scrollUntilVisible:
+    element:
       id: "btn_copy_board_letter"
-    timeout: 10000
+    direction: DOWN
+    timeout: 15000
 - assertVisible:
     id: "btn_copy_board_letter"
 - tapOn:
     id: "btn_copy_board_letter"
-- swipe:
-    start: "8%, 80%"
-    end: "8%, 30%"
-- extendedWaitUntil:
-    visible:
+- scrollUntilVisible:
+    element:
       id: "btn_binder_export_pdf"
-    timeout: 10000
+    direction: DOWN
+    timeout: 15000
+- assertVisible:
+    id: "btn_binder_export_pdf"
 - takeScreenshot: 03-pro-ai-examiner
