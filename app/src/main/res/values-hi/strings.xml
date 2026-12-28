@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CovenantIQ</string>
+    <string name="app_subtitle">नागरिक HOA सीसी एंड आर फोलियो</string>
+    <string name="widget_label">CovenantIQ समय सीमा</string>
+    <string name="widget_description">सक्रिय HOA उल्लंघन सुधार विंडो और एआरसी डीम्ड-अनुमोदित समय सीमा को ट्रैक करें।</string>
+    <string name="widget_loading_subtitle">सुधार समय सीमा लोड हो रही है...</string>
+    <string name="widget_no_active_case">सब साफ — कोई सक्रिय सुधार विंडो नहीं</string>
+    <string name="widget_days_left_format">%1$d दिन शेष</string>
+    <string name="widget_overdue_format">सुधार से %1$d दिन ऊपर</string>
+    <string name="tile_label">त्वरित सीसी एंड आर खोज</string>
+    <string name="shortcut_search_short">सीसी एंड आर खोजें</string>
+    <string name="shortcut_search_long">ऑफ़लाइन अनुक्रमित HOA उपनियम खोजें</string>
+    <string name="shortcut_compliance_short">सुधार समयरेखा</string>
+    <string name="shortcut_compliance_long">उल्लंघन सुधार विंडो और एआरसी चेकलिस्ट की जाँच करें</string>
+    <string name="shortcut_ai_short">जुर्माना जाँच</string>
+    <string name="shortcut_ai_long">एआई के साथ HOA जुर्माना नोटिस की क्रॉस-परीक्षा करें</string>
+
+    <string name="nav_rule_deck">नियम डेक</string>
+    <string name="nav_compliance">अनुपालन</string>
+    <string name="nav_ai_binder">एआई और बाइंडर</string>
+
+    <string name="cd_settings">सेटिंग्स और क्लाउड सिंक खोलें</string>
+    <string name="cd_clear_search">नियम खोज साफ़ करें</string>
+    <string name="cd_bookmark_rule">नियम बुकमार्क टॉगल करें</string>
+    <string name="cd_close_sheet">पैनल बंद करें</string>
+    <string name="cd_property_switcher">HOA संपत्ति बाइंडर स्विच करें</string>
+    <string name="cd_pro_badge">प्रो सुविधा</string>
+    <string name="cd_checklist_toggle">अनुपालन चरण टॉगल करें</string>
+
+    <string name="search_placeholder">सीसी एंड आर, पार्किंग, सौर, एस टी आर, §4.2 खोजें...</string>
+    <string name="filter_all">सभी नियम</string>
+    <string name="filter_parking">पार्किंग</string>
+    <string name="filter_pets">पालतू जानवर</string>
+    <string name="filter_rentals">किराये/एस टी आर</string>
+    <string name="filter_solar_ev">सोलर और ई वी</string>
+    <string name="filter_arc">ए आर सी और पेंट</string>
+    <string name="filter_fines">जुर्माना और सुनवाई</string>
+    <string name="filter_bookmarked_only">बुकमार्क किया गया</string>
+
+    <string name="rule_count_format">%1$d अनुक्रमित अनुभाग</string>
+    <string name="empty_rules_title">कोई मेल खाने वाले उपनियम अनुभाग नहीं</string>
+    <string name="empty_rules_body">व्यापक कीवर्ड जैसे पार्किंग, सोलर, लीज़, बाड़ का प्रयास करें, या अपना HOA सीसी एंड आर पीडीएफ आयात करें।</string>
+    <string name="action_reset_filters">फ़िल्टर रीसेट करें</string>
+    <string name="action_import_ccr">सीसी एंड आर पीडीएफ आयात करें</string>
+    <string name="action_export_markdown">अंश निर्यात करें (.md)</string>
+    <string name="action_log_violation">उल्लंघन / ए आर सी ट्रैक करें</string>
+    <string name="action_save_note">गृहस्वामी नोट सहेजें</string>
+    <string name="note_input_label">सरल-अंग्रेज़ी गृहस्वामी नोट</string>
+    <string name="note_input_hint">जैसे, 12 अक्टूबर को बोर्ड से पुष्टि की कि अतिथि पास 72 घंटे तक चलते हैं</string>
+    <string name="rule_detail_statutory_tag">वैधानिक ओवरराइड जाँच</string>
+
+    <string name="compliance_header">उल्लंघन सुधार और ए आर सी समयरेखा</string>
+    <string name="compliance_new_case">नया नोटिस / ए आर सी</string>
+    <string name="compliance_scrub_hint">दिन-प्रतिदिन जुर्माना संचय का निरीक्षण करने के लिए समयरेखा खींचें या टैप करें</string>
+    <string name="compliance_day_format">दिन डी+%1$d</string>
+    <string name="compliance_accrued_fine_format">संचित जुर्माना: $%1$d</string>
+    <string name="compliance_status_in_cure">वैधानिक सुधार विंडो के भीतर</string>
+    <string name="compliance_status_hearing">सुनवाई निर्धारित — अभी सुधार करें</string>
+    <string name="compliance_status_escalating">दंड प्रतिदिन बढ़ रहा है</string>
+    <string name="compliance_status_arc_deemed">ए आर सी स्वतः-अनुमोदन योग्य</string>
+    <string name="compliance_checklist_title">अनुपालन और विवाद चेकलिस्ट</string>
+    <string name="compliance_checklist_progress_format">%1$d में से %2$d चरण पूरे हुए</string>
+    <string name="compliance_export_csv">लॉग निर्यात करें (.csv)</string>
+    <string name="compliance_export_pdf">ए आर सी/विवाद पीडीएफ निर्यात करें (प्रो)</string>
+
+    <string name="new_case_title">उल्लंघन या ए आर सी फाइलिंग जोड़ें</string>
+    <string name="case_title_label">केस शीर्षक</string>
+    <string name="case_section_label">उद्धृत सीसी एंड आर अनुभाग</string>
+    <string name="case_type_violation">उल्लंघन सुधार विंडो</string>
+    <string name="case_type_arc">ए आर सी डीम्ड-अनुमोदित घड़ी</string>
+    <string name="case_cure_days_label">सुधार / समीक्षा विंडो (दिन)</string>
+    <string name="case_daily_fine_label">विंडो के बाद दैनिक जुर्माना ($)</string>
+    <string name="case_save_action">अनुपालन ट्रैकर बनाएँ</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_delete_case">केस हटाएँ</string>
+
+    <string name="ai_examiner_title">HOA जुर्माना और सीसी एंड आर क्रॉस-एग्जामिनर</string>
+    <string name="ai_examiner_subtitle">जेमिनी 2.5 फ्लैश या ऑफ़लाइन फ़ॉलबैक के साथ अपने अनुक्रमित उपनियमों के विरुद्ध उल्लंघन पत्रों की क्रॉस-जाँच करें।</string>
+    <string name="ai_notice_input_label">उल्लंघन नोटिस पाठ या सारांश</string>
+    <string name="ai_notice_placeholder">जुर्माना नोटिस पाठ, उद्धृत अनुभाग, सुधार समय सीमा और दैनिक दंड पेस्ट करें...</string>
+    <string name="ai_btn_snap_photo">नोटिस की फोटो लें</string>
+    <string name="ai_btn_pick_image">नोटिस छवि चुनें</string>
+    <string name="ai_btn_load_sample">नमूना नोटिस लोड करें</string>
+    <string name="ai_btn_analyze">नोटिस की क्रॉस-परीक्षा करें</string>
+    <string name="ai_analyzing">सीसी एंड आर अनुभागों की क्रॉस-परीक्षा हो रही है...</string>
+    <string name="ai_result_summary">सरल-अंग्रेज़ी नियम फैसला</string>
+    <string name="ai_result_citations">उद्धृत सीसी एंड आर अनुभाग</string>
+    <string name="ai_result_letter">विनम्र बोर्ड सुनवाई / ए आर सी पत्र</string>
+    <string name="ai_btn_copy_letter">बोर्ड पत्र कॉपी करें</string>
+    <string name="ai_badge_live_gemini">लाइव जेमिनी 2.5 फ्लैश</string>
+    <string name="ai_badge_offline_preview">ऑफ़लाइन deterministic क्रॉस-चेक</string>
+
+    <string name="binder_tools_title">दस्तावेज बाइंडर और संपत्ति प्रीसेट</string>
+    <string name="compare_properties_title">बहु-संपत्ति सीसी एंड आर तुलना (प्रो)</string>
+    <string name="add_property_label">संपत्ति स्विच या तुलना करें</string>
+
+    <string name="settings_title">सेटिंग्स, बिलिंग और क्लाउड सिंक</string>
+    <string name="settings_tier_free" formatted="false">फ्री टियर (100% ऑफ़लाइन FTS)</string>
+    <string name="settings_tier_pro">CovenantIQ प्रो सक्रिय</string>
+    <string name="settings_upgrade_cta">CovenantIQ प्रो अनलॉक करें</string>
+    <string name="settings_dynamic_color">मटेरियल यू डायनेमिक कलर</string>
+    <string name="settings_dynamic_color_sub">सिस्टम वॉलपेपर रंगों के साथ ऑर्गेनिक काम सेज पैलेट को ओवरराइड करें</string>
+    <string name="settings_cloud_sync_title">household सह-मालिक क्लाउड सिंक</string>
+    <string name="settings_cloud_sync_sub">वैकल्पिक Google साइन-इन + tenant-isolated Firestore सिंक</string>
+    <string name="settings_sign_in_google">Google से साइन इन करें</string>
+    <string name="settings_sign_out">साइन आउट</string>
+    <string name="settings_sync_now">बाइंडर अभी सिंक करें</string>
+    <string name="settings_pro_preview_toggle">डेवलपर / क्यूए प्रो पूर्वावलोकन</string>
+    <string name="settings_pro_preview_sub">ऑफ़लाइन प्रो AI क्रॉस-चेक, पीडीएफ पैकेट और बहु-संपत्ति तुलना का परीक्षण करें</string>
+
+    <string name="paywall_title">CovenantIQ प्रो में अपग्रेड करें</string>
+    <string name="paywall_subtitle">पूर्ण मल्टीमॉडल जुर्माना-नोटिस रक्षा, ब्रांडेड एआरसी विवाद पैकेट, और household सह-मालिक सिंक।</string>
+    <string name="paywall_monthly">मासिक योजना — $4.99/माह</string>
+    <string name="paywall_yearly">वार्षिक योजना — $29.99/वर्ष (सर्वोत्तम मूल्य)</string>
+    <string name="paywall_lifetime">आजीवन अनलॉक — $49.99</string>
+    <string name="paywall_restore">खरीदें पुनर्स्थापित करें</string>
+    <string name="paywall_billing_offline">प्ले बिलिंग ऑफ़लाइन अनुपलब्ध है — प्रो टूल का मूल्यांकन करने के लिए सेटिंग्स में QA प्रो पूर्वावलोकन का उपयोग करें।</string>
+
+    <string name="feedback_note_saved">गृहस्वामी नोट ऑफ़लाइन सहेजा गया</string>
+    <string name="feedback_exported_file">%1$s निर्यात किया गया</string>
+    <string name="feedback_import_success">%2$s से %1$d अनुभाग अनुक्रमित किए गए</string>
+    <string name="feedback_import_error">फ़ाइल अनुक्रमित नहीं की जा सकी: %1$s</string>
+    <string name="feedback_copied">क्लिपबोर्ड पर कॉपी किया गया</string>
+    <string name="feedback_sync_complete">क्लाउड बाइंडर सिंक हो गया</string>
+    <string name="feedback_sync_local_only">क्लाउड सिंक के लिए Google साइन-इन और नेटवर्क कनेक्शन की आवश्यकता है</string>
+</resources>

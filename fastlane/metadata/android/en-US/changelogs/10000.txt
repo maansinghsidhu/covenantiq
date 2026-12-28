@@ -1,0 +1,1 @@
+Initial 1.0.0 release of CovenantIQ: offline FTS4 HOA CC&R rule deck, interactive Canvas cure window & fine escalation timeline, ARC compliance checklist, Glance deadline widget, Quick Settings lookup tile, Play Billing v8 Pro tier, and Gemini 2.5 Flash fine-notice cross-examiner.

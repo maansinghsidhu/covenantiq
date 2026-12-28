@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Civic Property Folio Roof & Rule Ledger Emblem -->
+    <path
+        android:fillColor="#F7F9F5"
+        android:pathData="M54,24L25,45V78C25,80.2 26.8,82 29,82H79C81.2,82 83,80.2 83,78V45L54,24Z" />
+    <path
+        android:fillColor="#2E6F40"
+        android:pathData="M34,47H74V74H34Z" />
+    <!-- Indexed Folio Lines -->
+    <path
+        android:fillColor="#F7F9F5"
+        android:pathData="M40,53H68V56.5H40Z" />
+    <path
+        android:fillColor="#CDE8D3"
+        android:pathData="M40,60.5H62V64H40Z" />
+    <!-- Warm Brass Covenant Seal Badge -->
+    <path
+        android:fillColor="#F5B16D"
+        android:pathData="M67,67m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path
+        android:fillColor="#431C00"
+        android:pathData="M63,67.5L65.8,70.3L71.5,64.3L70.1,62.9L65.8,67.4L64.4,66.1Z" />
+</vector>

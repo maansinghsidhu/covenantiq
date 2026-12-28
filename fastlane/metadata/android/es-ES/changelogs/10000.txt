@@ -1,0 +1,1 @@
+Lanzamiento inicial 1.0.0 de CovenantIQ: conjunto de reglas HOA FTS4 offline, cronograma interactivo de plazos y multas en Canvas, lista de verificación ARC, widget Glance, mosaico de acceso rápido, nivel Pro Play Billing v8 y verificador Gemini 2.5 Flash.

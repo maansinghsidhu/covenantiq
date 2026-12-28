@@ -1,0 +1,1 @@
+CovenantIQ 1.0.0 최초 출시: 오프라인 FTS4 CC&amp;R 검색, 인터랙티브 위반 시정 타임라인, ARC 체크리스트, Glance 위젯, 퀵 설정 타일, Pro 결제, Gemini 2.5 Flash 벌금 심사관.

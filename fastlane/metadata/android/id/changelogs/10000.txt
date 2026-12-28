@@ -1,0 +1,1 @@
+Rilis awal 1.0.0 CovenantIQ: dek aturan CC&R HOA FTS4 offline, linimasa jendela pemulihan & eskalasi denda Canvas interaktif, checklist kepatuhan ARC, widget tenggat waktu Glance, ubin pencarian Pengaturan Cepat, tingkat Pro Play Billing v8, dan pemeriksa silang surat denda Gemini 2.5 Flash.

@@ -1,0 +1,1 @@
+CovenantIQ ilk 1.0.0 sürümü: çevrimdışı FTS4 HOA CC&R kural destesi, etkileşimli Canvas giderme penceresi ve ceza eskalasyon zaman çizelgesi, ARC uyumluluk kontrol listesi, Glance son tarih bileşeni, Hızlı Ayarlar arama döşemesi, Play Billing v8 Pro katmanı ve Gemini 2.5 Flash ceza bildirimi çapraz inceleyicisi.

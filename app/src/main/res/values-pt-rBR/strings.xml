@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CovenantIQ</string>
+    <string name="app_subtitle">Folio Cívico HOA CC&amp;R</string>
+    <string name="widget_label">Prazo CovenantIQ</string>
+    <string name="widget_description">Acompanhe prazos de cura de infrações HOA e datas ARC.</string>
+    <string name="widget_loading_subtitle">Carregando prazo de cura...</string>
+    <string name="widget_no_active_case">Tudo limpo — sem prazos ativos</string>
+    <string name="widget_days_left_format">%1$d dias restantes</string>
+    <string name="widget_overdue_format">%1$d dias em atraso</string>
+    <string name="tile_label">Consulta Rápida CC&amp;R</string>
+    <string name="shortcut_search_short">Buscar CC&amp;Rs</string>
+    <string name="shortcut_search_long">Buscar estatutos HOA indexados offline</string>
+    <string name="shortcut_compliance_short">Cronograma</string>
+    <string name="shortcut_compliance_long">Verificar prazo de cura e checklist ARC</string>
+    <string name="shortcut_ai_short">Revisão de Multa</string>
+    <string name="shortcut_ai_long">Examinar notificação de multa HOA com IA</string>
+
+    <string name="nav_rule_deck">Regras</string>
+    <string name="nav_compliance">Conformidade</string>
+    <string name="nav_ai_binder">IA e Pasta</string>
+
+    <string name="cd_settings">Abrir Configurações e Sincronização</string>
+    <string name="cd_clear_search">Limpar busca de regras</string>
+    <string name="cd_bookmark_rule">Alternar favorito de regra</string>
+    <string name="cd_close_sheet">Fechar painel</string>
+    <string name="cd_property_switcher">Trocar propriedade HOA</string>
+    <string name="cd_pro_badge">Recurso Pro</string>
+    <string name="cd_checklist_toggle">Alternar etapa de conformidade</string>
+
+    <string name="search_placeholder">Buscar CC&amp;Rs, parking, solar, STR, §4.2...</string>
+    <string name="filter_all">Todas as Regras</string>
+    <string name="filter_parking">Parking</string>
+    <string name="filter_pets">Pets</string>
+    <string name="filter_rentals">Aluguéis/STR</string>
+    <string name="filter_solar_ev">Solar e EV</string>
+    <string name="filter_arc">ARC e Pintura</string>
+    <string name="filter_fines">Multas e Audiências</string>
+    <string name="filter_bookmarked_only">Favoritas</string>
+
+    <string name="rule_count_format">%1$d seções indexadas</string>
+    <string name="empty_rules_title">Sem seções de estatutos</string>
+    <string name="empty_rules_body">Tente palavras-chave como parking, solar, aluguel, cerca ou importe seu PDF HOA CC&amp;R.</string>
+    <string name="action_reset_filters">Redefinir Filtros</string>
+    <string name="action_import_ccr">Importar PDF CC&amp;R</string>
+    <string name="action_export_markdown">Exportar Trechos (.md)</string>
+    <string name="action_log_violation">Registrar Infração / ARC</string>
+    <string name="action_save_note">Salvar Nota do Proprietário</string>
+    <string name="note_input_label">Nota em Linguagem Simples</string>
+    <string name="note_input_hint">ex., Confirmado com a diretoria em 12 out que passes duram 72h</string>
+    <string name="rule_detail_statutory_tag">Verificação Estatutária</string>
+
+    <string name="compliance_header">Cronograma de Infrações e ARC</string>
+    <string name="compliance_new_case">Novo Aviso / ARC</string>
+    <string name="compliance_scrub_hint">Arraste ou toque no cronograma para inspecionar multas diárias</string>
+    <string name="compliance_day_format">Dia D+%1$d</string>
+    <string name="compliance_accrued_fine_format">Multa Acumulada: $%1$d</string>
+    <string name="compliance_status_in_cure">Dentro do Prazo Estatutário</string>
+    <string name="compliance_status_hearing">Audiência Agendada — Curar Agora</string>
+    <string name="compliance_status_escalating">Multa Acumulando Diariamente</string>
+    <string name="compliance_status_arc_deemed">Elegível para Aprovação Automática ARC</string>
+    <string name="compliance_checklist_title">Checklist de Disputas</string>
+    <string name="compliance_checklist_progress_format">%1$d de %2$d etapas concluídas</string>
+    <string name="compliance_export_csv">Exportar Registro (.csv)</string>
+    <string name="compliance_export_pdf">Exportar PDF ARC/Disputa (Pro)</string>
+
+    <string name="new_case_title">Adicionar Infração ou Solicitação ARC</string>
+    <string name="case_title_label">Título do Caso</string>
+    <string name="case_section_label">Seção CC&amp;R Citada</string>
+    <string name="case_type_violation">Prazo de Cura</string>
+    <string name="case_type_arc">Relógio de Aprovação ARC</string>
+    <string name="case_cure_days_label">Prazo de Cura / Revisão (Dias)</string>
+    <string name="case_daily_fine_label">Multa Diária Após Prazo ($)</string>
+    <string name="case_save_action">Criar Rastreador de Conformidade</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete_case">Remover Caso</string>
+
+    <string name="ai_examiner_title">Examinador de Multas e CC&amp;R</string>
+    <string name="ai_examiner_subtitle">Compare notificações com estatutos usando Gemini 2.5 Flash ou offline.</string>
+    <string name="ai_notice_input_label">Texto ou Resumo da Notificação</string>
+    <string name="ai_notice_placeholder">Cole o texto da multa, seção citada, prazo e multa diária...</string>
+    <string name="ai_btn_snap_photo">Fotografar Notificação</string>
+    <string name="ai_btn_pick_image">Escolher Imagem</string>
+    <string name="ai_btn_load_sample">Carregar Exemplo</string>
+    <string name="ai_btn_analyze">Examinar Notificação</string>
+    <string name="ai_analyzing">Examinando seções CC&amp;R...</string>
+    <string name="ai_result_summary">Veredito em Linguagem Simples</string>
+    <string name="ai_result_citations">Seções CC&amp;R Citadas</string>
+    <string name="ai_result_letter">Carta Modelo para a Diretoria / ARC</string>
+    <string name="ai_btn_copy_letter">Copiar Carta</string>
+    <string name="ai_badge_live_gemini">Gemini 2.5 Flash Ativo</string>
+    <string name="ai_badge_offline_preview">Verificação Local Determinista</string>
+
+    <string name="binder_tools_title">Pasta e Ferramentas de Propriedade</string>
+    <string name="compare_properties_title">Comparação CC&amp;R Multipropriedade (Pro)</string>
+    <string name="add_property_label">Trocar ou Comparar Propriedade</string>
+
+    <string name="settings_title">Configurações, Faturamento e Nuvem</string>
+    <string name="settings_tier_free" formatted="false">Nível Gratuito (FTS 100% Offline)</string>
+    <string name="settings_tier_pro">CovenantIQ Pro Ativo</string>
+    <string name="settings_upgrade_cta">Desbloquear CovenantIQ Pro</string>
+    <string name="settings_dynamic_color">Cor Dinâmica Material You</string>
+    <string name="settings_dynamic_color_sub">Usar cores do papel de parede do sistema</string>
+    <string name="settings_cloud_sync_title">Sincronização Cloud para Co-proprietários</string>
+    <string name="settings_cloud_sync_sub">Google Sign-In opcional + Firestore isolado</string>
+    <string name="settings_sign_in_google">Entrar com o Google</string>
+    <string name="settings_sign_out">Sair</string>
+    <string name="settings_sync_now">Sincronizar Agora</string>
+    <string name="settings_pro_preview_toggle">Pré-visualização Pro para Desenvolvedores</string>
+    <string name="settings_pro_preview_sub">Testar IA Pro, PDF e multipropriedade offline</string>
+
+    <string name="paywall_title">Atualizar para CovenantIQ Pro</string>
+    <string name="paywall_subtitle">Defesa multimodal completa, pacotes ARC com marca e sincronização em nuvem.</string>
+    <string name="paywall_monthly">Plano Mensal — R$ 24,90/mês</string>
+    <string name="paywall_yearly">Plano Anual — R$ 149,90/ano (Melhor Valor)</string>
+    <string name="paywall_lifetime">Desbloqueio Vitalício — R$ 249,90</string>
+    <string name="paywall_restore">Restaurar Compras</string>
+    <string name="paywall_billing_offline">Play Billing indisponível offline — use a Pré-visualização Pro.</string>
+
+    <string name="feedback_note_saved">Nota de proprietário salva offline</string>
+    <string name="feedback_exported_file">Exportado %1$s</string>
+    <string name="feedback_import_success">Indexadas %1$d seções de %2$s</string>
+    <string name="feedback_import_error">Falha ao indexar arquivo: %1$s</string>
+    <string name="feedback_copied">Copiado para a área de transferência</string>
+    <string name="feedback_sync_complete">Pasta em nuvem sincronizada</string>
+    <string name="feedback_sync_local_only">Sincronização exige Google Sign-In e internet</string>
+</resources>

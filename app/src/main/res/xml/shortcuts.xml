@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="search_ccr"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_search_short"
+        android:shortcutLongLabel="@string/shortcut_search_long">
+        <intent
+            android:action="com.northfield.covenantiq.ACTION_SEARCH_RULES"
+            android:targetPackage="com.northfield.covenantiq"
+            android:targetClass="com.northfield.covenantiq.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="compliance_timeline"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_compliance_short"
+        android:shortcutLongLabel="@string/shortcut_compliance_long">
+        <intent
+            android:action="com.northfield.covenantiq.ACTION_COMPLIANCE_TIMELINE"
+            android:targetPackage="com.northfield.covenantiq"
+            android:targetClass="com.northfield.covenantiq.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="ai_fine_check"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_ai_short"
+        android:shortcutLongLabel="@string/shortcut_ai_long">
+        <intent
+            android:action="com.northfield.covenantiq.ACTION_AI_FINE_CHECK"
+            android:targetPackage="com.northfield.covenantiq"
+            android:targetClass="com.northfield.covenantiq.MainActivity" />
+    </shortcut>
+</shortcuts>

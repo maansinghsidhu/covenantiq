@@ -1,0 +1,17 @@
+Busca en CC&Rs, estatutos y normas arquitectónicas de HOA de 100 páginas en segundos: 100% offline, sin inicio de sesión obligatorio y sin anuncios.
+
+CovenantIQ convierte los densos documentos de asociaciones de propietarios en un conjunto de reglas indexado y un registro de cumplimiento para que puedas verificar avisos de multas, proteger los plazos de subsanación estatutarios y preparar presentaciones de revisión arquitectónica (ARC) con total confianza.
+
+FUNCIONES OFFLINE PRINCIPALES (GRATIS)
+• Conjunto de reglas CC&R de texto completo instantáneo: Importa archivos PDF o de texto de CC&Rs y estatutos de HOA en un índice SQLite de texto completo en el dispositivo, organizado por Estacionamiento, Mascotas, Alquileres/STR, Solar y EV, ARC y Pintura, y Multas y Audiencias.
+• Cronograma interactivo de escalamiento de multas y subsanación: Visualiza día a día los plazos de subsanación estatutarios, fechas de audiencias de la Junta, curvas de penalización diaria y cuentas regresivas de aprobación automática ARC de 45 días.
+• Lista de verificación de cumplimiento y pruebas: Realiza un seguimiento de fotos con marca de tiempo, comprobaciones de muestras de color y recibos de correo certificado con exportaciones de extractos en Markdown y CSV compatible con fórmulas.
+• Favoritos y notas del propietario: Guarda secciones clave con notas en lenguaje sencillo e inicia búsquedas instantáneas desde el mosaico de configuración rápida de Android o el widget de pantalla de inicio Glance.
+
+COVENANTIQ PRO
+• Verificador cruzado multimodal de avisos de multas (Gemini 2.5 Flash): Toma una foto o pega una notificación de infracción para verificar las secciones de CC&R citadas, detectar avisos de audiencia faltantes y redactar una carta cortés de respuesta a la junta de HOA.
+• Paquete PDF de pruebas de disputa y ARC con marca: Exporta un dossier PDF estructurado con verificación de lista de verificación y extractos de estatutos citados.
+• Comparación multipropiedad y sincronización en la nube para coetarios: Compara reglas de HOA lado a lado y sincroniza carpetas entre dispositivos del hogar mediante inicio de sesión opcional de Google.
+
+PROMESA DE PRIVACIDAD
+Tus documentos y cronogramas de cumplimiento permanecen en tu dispositivo por defecto. Sin anuncios, sin rastreadores de comportamiento y sin muro de registro obligatorio.

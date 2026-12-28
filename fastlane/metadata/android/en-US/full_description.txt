@@ -1,0 +1,17 @@
+Search 100-page HOA CC&Rs, bylaws, and architectural guidelines in seconds—100% offline, with zero forced login and zero ads.
+
+CovenantIQ turns dense homeowner association PDFs into an indexed, searchable rule deck and compliance folio so you can verify fine notices, protect statutory cure windows, and prepare architectural review (ARC) submissions with confidence.
+
+KEY OFFLINE FEATURES (FREE)
+• Instant Full-Text CC&R Rule Deck: Import HOA CC&R and bylaw PDFs or text files into an on-device SQLite full-text index organized by Parking, Pets, Rentals/STR, Solar & EV, ARC & Paint, and Fines & Hearings.
+• Interactive Fine Escalation & Cure Timeline: Scrub day-by-day across statutory cure windows, Board hearing dates, daily penalty curves, and 45-day ARC deemed-approved countdowns.
+• Compliance & Evidence Checklist: Track timestamped photos, color swatch checks, and certified mail receipts with Markdown excerpt and formula-safe CSV exports.
+• Homeowner Bookmarks & Notes: Save key sections with plain-English notes and launch instant lookup from the Android Quick Settings Tile or Home Screen Glance Widget.
+
+COVENANTIQ PRO
+• Multimodal Fine-Notice Cross-Examiner (Gemini 2.5 Flash): Snap a photo or paste a violation letter to verify cited CC&R sections, spot missing hearing notices, and draft a polite HOA board response letter.
+• Branded ARC & Dispute Evidence PDF Packet: Export a structured PDF dossier with checklist verification and cited bylaw excerpts.
+• Multi-Property Comparison & Co-Owner Cloud Sync: Compare HOA rules side-by-side and sync binders across household devices via optional Google Sign-In.
+
+PRIVACY PROMISE
+Your documents and compliance timelines stay on your device by default. Zero ads, zero behavioral trackers, and no mandatory sign-up wall.

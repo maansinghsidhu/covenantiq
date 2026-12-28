@@ -1,0 +1,17 @@
+Durchsuchen Sie 100-seitige HOA-CC&Rs, Satzungen und architektonische Richtlinien in Sekunden – zu 100 % offline, ohne erzwungene Anmeldung und ohne Werbung.
+
+CovenantIQ verwandelt dichte Dokumente von Eigentümergemeinschaften in ein indexiertes Regelsystem und Compliance-Protokoll, damit Sie Bußgeldbescheide überprüfen, gesetzliche Fristen zur Mängelbeseitigung schützen und Anträge auf architektonische Prüfung (ARC) mit Zuversicht vorbereiten können.
+
+WICHTIGE OFFLINE-FUNKTIONEN (KOSTENLOS)
+• Sofortiges Volltext-CC&R-Regelwerk: Importieren Sie HOA-CC&R- und Satzungs-PDFs oder Textdateien in einen lokalen SQLite-Volltextindex, organisiert nach Parken, Haustieren, Vermietung/STR, Solar & EV, ARC & Anstrich sowie Bußgeldern & Anhörungen.
+• Interaktive Bußgeldeskalation und Fristen-Timeline: Verfolgen Sie Tag für Tag gesetzliche Fristen zur Mängelbeseitigung, Termine für Vorstandsanhörungen, tägliche Strafkurven und den 45-Tage-Countdown für die automatische ARC-Genehmigung.
+• Compliance- und Nachweis-Checkliste: Verfolgen Sie zeitgestempelte Fotos, Farbmusterprüfungen und Einschreibungsbelege mit Auszugsexporten im Markdown-Format und formelsicheren CSV-Dateien.
+• Lesezeichen und Notizen des Eigentümers: Speichern Sie wichtige Abschnitte mit verständlichen Notizen und starten Sie sofortige Suchen über die Android Quick Settings Tile oder das Glance-Startbildschirm-Widget.
+
+COVENANTIQ PRO
+• Multimodaler Bußgeldbescheid-Prüfer (Gemini 2.5 Flash): Machen Sie ein Foto oder fügen Sie einen Verstoßbescheid ein, um zitierte CC&R-Abschnitte zu überprüfen, fehlende Anhörungsmitteilungen zu erkennen und einen höflichen Antwortbrief an den HOA-Vorstand zu verfassen.
+• Branded ARC & Dispute Evidence PDF Packet: Exportieren Sie ein strukturiertes PDF-Dossier mit Checklistenprüfung und zitierten Satzungsauszügen.
+• Objektübergreifender Vergleich & Cloud-Synchronisierung für Miteigentümer: Vergleichen Sie HOA-Regeln Seite an Seite und synchronisieren Sie Ordner über optionale Google-Anmeldung auf Ihren Haushaltsgeräten.
+
+DATENSCHUTZVERSPRECHEN
+Ihre Dokumente und Compliance-Zeitpläne verbleiben standardmäßig auf Ihrem Gerät. Keine Werbung, keine Verhaltens-Tracker und kein Zwang zur Registrierung.

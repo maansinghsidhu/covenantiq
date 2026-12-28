@@ -1,0 +1,17 @@
+Cari CC&R HOA 100 halaman, anggaran rumah tangga, dan pedoman arsitektur dalam hitungan detik—100% offline, tanpa login paksa dan tanpa iklan.
+
+CovenantIQ mengubah PDF asosiasi pemilik rumah yang padat menjadi dek aturan yang dapat dicari dan folio kepatuhan sehingga Anda dapat memverifikasi surat denda, melindungi jendela pemulihan hukum, dan menyiapkan pengajuan tinjauan arsitektur (ARC) dengan percaya diri.
+
+FITUR OFFLINE UTAMA (GRATIS)
+• Dek Aturan CC&R Teks Penuh Instan: Impor PDF atau file teks CC&R dan anggaran rumah tangga HOA ke dalam indeks teks penuh SQLite on-device yang disusun berdasarkan Parkir, Hewan Peliharaan, Sewa/STR, Solar & EV, ARC & Cat, serta Denda & Sidang.
+• Linimasa Eskalasi Denda & Pemulihan Interaktif: Geser hari ke hari melintasi jendela pemulihan hukum, tanggal sidang dewan, kurva penalti harian, dan hitung mundur persetujuan otomatis ARC 45 hari.
+• Checklist Kepatuhan & Bukti: Lacak foto bertanda waktu, pemeriksaan sampel warna, dan tanda terima pos tercatat dengan kutipan Markdown dan ekspor CSV yang aman dari rumus.
+• Bookmark & Catatan Pemilik Rumah: Simpan bagian penting dengan catatan bahasa sederhana dan luncurkan pencarian instan dari Ubin Pengaturan Cepat Android atau Widget Glance Beranda.
+
+COVENANTIQ PRO
+• Pemeriksa Silang Surat Denda Multimodal (Gemini 2.5 Flash): Ambil foto atau tempel surat pelanggaran untuk memverifikasi bagian CC&R yang dikutip, menemukan pemberitahuan sidang yang hilang, dan membuat draf surat tanggapan dewan HOA yang sopan.
+• Paket PDF Bukti ARC & Sengketa Bermerek: Ekspor dossier PDF terstruktur dengan verifikasi checklist dan kutipan anggaran rumah tangga.
+• Perbandingan Multi-Properti & Sinkronisasi Cloud Co-Owner: Bandingkan aturan HOA berdampingan dan sinkronkan binder di seluruh perangkat rumah tangga melalui Google Sign-In opsional.
+
+JANJI PRIVASI
+Dokumen dan linimasa kepatuhan Anda tetap berada di perangkat Anda secara default. Tanpa iklan, tanpa pelacak perilaku, dan tanpa dinding pendaftaran wajib.
