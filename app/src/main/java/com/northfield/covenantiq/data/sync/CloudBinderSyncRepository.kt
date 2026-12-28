@@ -40,7 +40,7 @@ class CloudBinderSyncRepository(
         if (!isFirebaseInitialized()) return null
         return runCatching {
             val auth = FirebaseAuth.getInstance()
-            auth.tenantId = BuildConfig.FIREBASE_TENANT_ID
+            auth.setTenantId(BuildConfig.FIREBASE_TENANT_ID)
             auth
         }.getOrNull()
     }

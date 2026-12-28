@@ -9,6 +9,7 @@ import androidx.glance.appwidget.updateAll
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.northfield.covenantiq.CovenantIqApp
+import com.northfield.covenantiq.MainActivity
 import com.northfield.covenantiq.R
 import com.northfield.covenantiq.data.billing.PlayBillingManager
 import com.northfield.covenantiq.data.local.CovenantSampleCorpus
