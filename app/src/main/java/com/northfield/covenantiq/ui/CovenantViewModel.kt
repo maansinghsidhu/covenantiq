@@ -156,20 +156,25 @@ class CovenantViewModel(
     ) { values ->
         val seeded = values[0] as Boolean
         val tab = values[1] as CovenantTab
+
         @Suppress("UNCHECKED_CAST")
         val props = values[2] as List<PropertyBinder>
         val prefs = values[3] as UserPrefsSnapshot
         val query = values[4] as String
         val cat = values[5] as RuleCategory
         val bookmarkedOnly = values[6] as Boolean
+
         @Suppress("UNCHECKED_CAST")
         val sections = values[7] as List<CcrSection>
+
         @Suppress("UNCHECKED_CAST")
         val filtered = values[8] as List<CcrSection>
+
         @Suppress("UNCHECKED_CAST")
         val cases = values[9] as List<ComplianceCase>
         val requestedCaseId = values[10] as String?
         val day = values[11] as Int
+
         @Suppress("UNCHECKED_CAST")
         val allSteps = values[12] as List<ChecklistStep>
         val billingState = values[13] as BillingUiState
