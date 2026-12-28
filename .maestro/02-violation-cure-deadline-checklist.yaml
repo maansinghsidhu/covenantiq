@@ -1,0 +1,53 @@
+appId: com.northfield.covenantiq
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: "tab_compliance"
+    timeout: 15000
+- tapOn:
+    id: "tab_compliance"
+- extendedWaitUntil:
+    visible:
+      id: "canvas_compliance_timeline"
+    timeout: 10000
+- tapOn:
+    id: "btn_day_30"
+- assertVisible:
+    id: "txt_timeline_fine"
+- swipe:
+    start: "8%, 80%"
+    end: "8%, 35%"
+- extendedWaitUntil:
+    visible:
+      id: "chk_step_step-3"
+    timeout: 10000
+- tapOn:
+    id: "chk_step_step-3"
+- swipe:
+    start: "8%, 35%"
+    end: "8%, 85%"
+- extendedWaitUntil:
+    visible:
+      id: "btn_new_case"
+    timeout: 10000
+- tapOn:
+    id: "btn_new_case"
+- extendedWaitUntil:
+    visible:
+      id: "input_case_title"
+    timeout: 10000
+- tapOn:
+    id: "input_case_title"
+- inputText: "Patio Pergola ARC"
+- hideKeyboard
+- tapOn:
+    id: "btn_type_arc"
+- tapOn:
+    id: "btn_save_case"
+- extendedWaitUntil:
+    visible:
+      id: "canvas_compliance_timeline"
+    timeout: 10000
+- takeScreenshot: 02-compliance-timeline

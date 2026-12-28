@@ -9,7 +9,7 @@ val SageOnPrimaryLight = Color(0xFFFFFFFF)
 val SagePrimaryContainerLight = Color(0xFFCDE8D3)
 val SageOnPrimaryContainerLight = Color(0xFF0F381B)
 
-val BrassSecondaryLight = Color(0xFFB45309)
+val BrassSecondaryLight = Color(0xFF9A4306)
 val BrassOnSecondaryLight = Color(0xFFFFFFFF)
 val BrassSecondaryContainerLight = Color(0xFFFDE8D3)
 val BrassOnSecondaryContainerLight = Color(0xFF431C00)
@@ -26,7 +26,9 @@ val OnErrorContainerLight = Color(0xFF410E0B)
 
 val BackgroundLight = Color(0xFFF7F9F5)
 val SurfaceContainerLight = Color(0xFFEBF0E6)
+val SurfaceContainerLowLight = Color(0xFFF1F5ED)
 val SurfaceContainerHighLight = Color(0xFFE1E8DA)
+val SurfaceContainerHighestLight = Color(0xFFD7E0CE)
 val OnSurfaceLight = Color(0xFF181D18)
 val OnSurfaceVariantLight = Color(0xFF414940)
 val OutlineLight = Color(0xFF717970)
@@ -54,7 +56,9 @@ val OnErrorContainerDark = Color(0xFFF9DEDC)
 
 val BackgroundDark = Color(0xFF131713)
 val SurfaceContainerDark = Color(0xFF1C221C)
+val SurfaceContainerLowDark = Color(0xFF171C17)
 val SurfaceContainerHighDark = Color(0xFF252C25)
+val SurfaceContainerHighestDark = Color(0xFF2F372F)
 val OnSurfaceDark = Color(0xFFE3E8E1)
 val OnSurfaceVariantDark = Color(0xFFC1C9BE)
 val OutlineDark = Color(0xFF8B9389)
@@ -84,7 +88,9 @@ val CovenantLightColorScheme = lightColorScheme(
     surfaceVariant = SurfaceContainerLight,
     onSurfaceVariant = OnSurfaceVariantLight,
     surfaceContainer = SurfaceContainerLight,
+    surfaceContainerLow = SurfaceContainerLowLight,
     surfaceContainerHigh = SurfaceContainerHighLight,
+    surfaceContainerHighest = SurfaceContainerHighestLight,
     outline = OutlineLight,
     outlineVariant = OutlineVariantLight,
 )
@@ -113,7 +119,9 @@ val CovenantDarkColorScheme = darkColorScheme(
     surfaceVariant = SurfaceContainerDark,
     onSurfaceVariant = OnSurfaceVariantDark,
     surfaceContainer = SurfaceContainerDark,
+    surfaceContainerLow = SurfaceContainerLowDark,
     surfaceContainerHigh = SurfaceContainerHighDark,
+    surfaceContainerHighest = SurfaceContainerHighestDark,
     outline = OutlineDark,
     outlineVariant = OutlineVariantDark,
 )

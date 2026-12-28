@@ -7,6 +7,7 @@ import android.graphics.Bitmap
 import android.net.Uri
 import androidx.glance.appwidget.updateAll
 import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.viewModelScope
 import com.northfield.covenantiq.CovenantIqApp
 import com.northfield.covenantiq.MainActivity
@@ -33,7 +34,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.stateIn
-import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import java.time.LocalDate
 
@@ -70,8 +70,9 @@ data class CovenantUiState(
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
-class CovenantViewModel(
+class CovenantViewModel @JvmOverloads constructor(
     application: Application,
+    private val savedStateHandle: SavedStateHandle = SavedStateHandle(),
 ) : AndroidViewModel(application) {
 
     private val app = application as CovenantIqApp
@@ -82,13 +83,13 @@ class CovenantViewModel(
     private val cloudSync = app.cloudSyncRepository
     private val pdfGenerator = app.pdfPacketGenerator
 
-    private val activeTabFlow = MutableStateFlow(CovenantTab.RULE_DECK)
-    private val searchQueryFlow = MutableStateFlow("")
-    private val categoryFlow = MutableStateFlow(RuleCategory.ALL)
-    private val bookmarkedOnlyFlow = MutableStateFlow(false)
-    private val activeCaseIdFlow = MutableStateFlow<String?>(null)
-    private val selectedDayFlow = MutableStateFlow(18)
-    private val aiNoticeInputFlow = MutableStateFlow("")
+    private val activeTabFlow = savedStateHandle.getStateFlow(KEY_TAB, CovenantTab.RULE_DECK.name)
+    private val searchQueryFlow = savedStateHandle.getStateFlow(KEY_SEARCH, "")
+    private val categoryFlow = savedStateHandle.getStateFlow(KEY_CATEGORY, RuleCategory.ALL.key)
+    private val bookmarkedOnlyFlow = savedStateHandle.getStateFlow(KEY_BOOKMARKED, false)
+    private val activeCaseIdFlow = savedStateHandle.getStateFlow<String?>(KEY_CASE_ID, null)
+    private val selectedDayFlow = savedStateHandle.getStateFlow(KEY_DAY, 18)
+    private val aiNoticeInputFlow = savedStateHandle.getStateFlow(KEY_AI_INPUT, "")
     private val aiBitmapFlow = MutableStateFlow<Bitmap?>(null)
     private val aiAnalyzingFlow = MutableStateFlow(false)
     private val aiResultFlow = MutableStateFlow<FineCrossCheckResult?>(null)
@@ -119,7 +120,8 @@ class CovenantViewModel(
         categoryFlow,
         bookmarkedOnlyFlow,
         sectionsFlow,
-    ) { propId, query, cat, bookmarkedOnly, allForProp ->
+    ) { propId, query, catKey, bookmarkedOnly, allForProp ->
+        val cat = RuleCategory.fromKey(catKey)
         if (query.isBlank()) {
             allForProp.filter { sec ->
                 (cat == RuleCategory.ALL || sec.category == cat) &&
@@ -155,13 +157,15 @@ class CovenantViewModel(
         ),
     ) { values ->
         val seeded = values[0] as Boolean
-        val tab = values[1] as CovenantTab
+        val tabName = values[1] as String
+        val tab = runCatching { CovenantTab.valueOf(tabName) }.getOrDefault(CovenantTab.RULE_DECK)
 
         @Suppress("UNCHECKED_CAST")
         val props = values[2] as List<PropertyBinder>
         val prefs = values[3] as UserPrefsSnapshot
         val query = values[4] as String
-        val cat = values[5] as RuleCategory
+        val catKey = values[5] as String
+        val cat = RuleCategory.fromKey(catKey)
         val bookmarkedOnly = values[6] as Boolean
 
         @Suppress("UNCHECKED_CAST")
@@ -238,38 +242,38 @@ class CovenantViewModel(
 
     fun handleLaunchAction(action: String?) {
         when (action) {
-            MainActivity.ACTION_COMPLIANCE_TIMELINE -> activeTabFlow.value = CovenantTab.COMPLIANCE
-            MainActivity.ACTION_AI_FINE_CHECK -> activeTabFlow.value = CovenantTab.AI_BINDER
-            MainActivity.ACTION_SEARCH_RULES -> activeTabFlow.value = CovenantTab.RULE_DECK
+            MainActivity.ACTION_COMPLIANCE_TIMELINE -> savedStateHandle[KEY_TAB] = CovenantTab.COMPLIANCE.name
+            MainActivity.ACTION_AI_FINE_CHECK -> savedStateHandle[KEY_TAB] = CovenantTab.AI_BINDER.name
+            MainActivity.ACTION_SEARCH_RULES -> savedStateHandle[KEY_TAB] = CovenantTab.RULE_DECK.name
         }
     }
 
     fun selectTab(tab: CovenantTab) {
-        activeTabFlow.value = tab
+        savedStateHandle[KEY_TAB] = tab.name
     }
 
     fun updateSearchQuery(query: String) {
-        searchQueryFlow.value = query
+        savedStateHandle[KEY_SEARCH] = query
     }
 
     fun selectCategory(category: RuleCategory) {
-        categoryFlow.value = category
+        savedStateHandle[KEY_CATEGORY] = category.key
     }
 
     fun toggleBookmarkedOnly() {
-        bookmarkedOnlyFlow.update { !it }
+        savedStateHandle[KEY_BOOKMARKED] = !bookmarkedOnlyFlow.value
     }
 
     fun resetFilters() {
-        searchQueryFlow.value = ""
-        categoryFlow.value = RuleCategory.ALL
-        bookmarkedOnlyFlow.value = false
+        savedStateHandle[KEY_SEARCH] = ""
+        savedStateHandle[KEY_CATEGORY] = RuleCategory.ALL.key
+        savedStateHandle[KEY_BOOKMARKED] = false
     }
 
     fun selectProperty(propertyId: String) {
         viewModelScope.launch {
             prefsRepo.setActivePropertyId(propertyId)
-            activeCaseIdFlow.value = null
+            savedStateHandle[KEY_CASE_ID] = null
         }
     }
 
@@ -287,11 +291,11 @@ class CovenantViewModel(
     }
 
     fun selectCase(caseId: String) {
-        activeCaseIdFlow.value = caseId
+        savedStateHandle[KEY_CASE_ID] = caseId
     }
 
     fun selectTimelineDay(day: Int) {
-        selectedDayFlow.value = day.coerceIn(0, 60)
+        savedStateHandle[KEY_DAY] = day.coerceIn(0, 60)
     }
 
     fun toggleChecklistStep(step: ChecklistStep) {
@@ -319,8 +323,8 @@ class CovenantViewModel(
                     dailyFineUsd = dailyFineUsd,
                 ),
             )
-            activeCaseIdFlow.value = created.id
-            activeTabFlow.value = CovenantTab.COMPLIANCE
+            savedStateHandle[KEY_CASE_ID] = created.id
+            savedStateHandle[KEY_TAB] = CovenantTab.COMPLIANCE.name
             refreshWidgets()
         }
     }
@@ -328,7 +332,7 @@ class CovenantViewModel(
     fun deleteCase(caseId: String) {
         viewModelScope.launch {
             repo.deleteComplianceCase(caseId)
-            activeCaseIdFlow.value = null
+            savedStateHandle[KEY_CASE_ID] = null
             refreshWidgets()
         }
     }
@@ -366,7 +370,7 @@ class CovenantViewModel(
     fun shareComplianceCsv(onShareUri: (Uri, String) -> Unit) {
         viewModelScope.launch {
             val state = uiState.value
-            val stepsByCase = state.checklistSteps.groupBy { it.caseId }
+            val stepsByCase = repo.getAllChecklistStepsOnce().groupBy { it.caseId }
             val csv = ExportSanitizer.buildCsvComplianceLog(
                 cases = state.cases,
                 stepsByCase = stepsByCase,
@@ -401,7 +405,7 @@ class CovenantViewModel(
     }
 
     fun updateAiNoticeInput(text: String) {
-        aiNoticeInputFlow.value = text
+        savedStateHandle[KEY_AI_INPUT] = text
     }
 
     fun setAiNoticeBitmap(bitmap: Bitmap?) {
@@ -409,7 +413,7 @@ class CovenantViewModel(
     }
 
     fun loadSampleNotice() {
-        aiNoticeInputFlow.value = "HOA NOTICE OF VIOLATION: Pursuant to Section 8.01 & 9.03, " +
+        savedStateHandle[KEY_AI_INPUT] = "HOA NOTICE OF VIOLATION: Pursuant to Section 8.01 & 9.03, " +
             "your side-yard cedar fence stain appears out of palette. " +
             "Cure within 14 days or a $50/day fine will begin without further notice."
     }
@@ -506,6 +510,14 @@ class CovenantViewModel(
     }
 
     companion object {
+        private const val KEY_TAB = "active_tab"
+        private const val KEY_SEARCH = "search_query"
+        private const val KEY_CATEGORY = "selected_category"
+        private const val KEY_BOOKMARKED = "bookmarked_only"
+        private const val KEY_CASE_ID = "active_case_id"
+        private const val KEY_DAY = "selected_timeline_day"
+        private const val KEY_AI_INPUT = "ai_notice_input"
+
         val SKU_MONTHLY: String = PlayBillingManager.SKU_MONTHLY
         val SKU_YEARLY: String = PlayBillingManager.SKU_YEARLY
         val SKU_LIFETIME: String = PlayBillingManager.SKU_LIFETIME
