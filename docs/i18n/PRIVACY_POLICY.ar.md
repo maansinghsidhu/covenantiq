@@ -3,7 +3,7 @@
 **تاريخ السريان:** 28 ديسمبر 2026  
 **المطور:** Northfield Software LTD (Maani Singh)  
 **العنوان:** 89 Queens Head Road, Birmingham, UK  
-**للتواصل:** maanindersinghsidhu@gmail.com  
+**للتواصل:** support@northfieldsoftware.co.uk  
 
 ## 1. هندسة تعتمد على العمل بدون إنترنت أولاً
 يقوم CovenantIQ بتخزين مستندات اللوائح، الإشارات المرجعية، ملاحظات مالك المنزل، جداول العلاج، وقوائم الامتثال محلياً على جهازك باستخدام قاعدة بيانات SQLite.

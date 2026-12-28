@@ -3,7 +3,7 @@
 **Yürürlük Tarihi:** 28 Aralık 2026  
 **Geliştirici:** Northfield Software LTD (Maani Singh)  
 **Adres:** 89 Queens Head Road, Birmingham, UK  
-**İletişim:** maanindersinghsidhu@gmail.com  
+**İletişim:** support@northfieldsoftware.co.uk  
 
 ## 1. Çevrimdışı Öncelikli Mimari
 CovenantIQ, HOA CC&R belgelerinizi, kural yer işaretlerinizi, ev sahibi notlarınızı, ihlal giderme zaman çizelgelerinizi ve uyumluluk kontrol listelerinizi Room SQLite ve DataStore Tercihleri kullanarak cihazınızda yerel olarak saklar.

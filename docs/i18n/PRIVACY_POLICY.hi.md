@@ -3,7 +3,7 @@
 **प्रभावी तिथि:** 28 दिसंबर 2026  
 **विकासक:** Northfield Software LTD (Maani Singh)  
 **पता:** 89 Queens Head Road, Birmingham, UK  
-**संपर्क:** maanindersinghsidhu@gmail.com  
+**संपर्क:** support@northfieldsoftware.co.uk  
 
 ## 1. ऑफ़लाइन-प्रथम वास्तुकला
 CovenantIQ आपके HOA CC&R दस्तावेज़ों, नियम बुकमार्क, गृहस्वामी नोट्स, उल्लंघन सुधार समयरेखा और अनुपालन चेकलिस्ट को Room SQLite और DataStore Preferences का उपयोग करके आपके डिवाइस पर स्थानीय रूप से संग्रहीत करता है।

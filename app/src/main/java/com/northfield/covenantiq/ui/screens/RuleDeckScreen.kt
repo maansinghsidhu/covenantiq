@@ -107,7 +107,26 @@ fun RuleDeckScreen(
                 .padding(horizontal = 16.dp),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
-            RuleCategory.entries.forEach { cat ->
+            FilterChip(
+                selected = state.selectedCategory == RuleCategory.ALL && !state.bookmarkedOnly,
+                onClick = {
+                    onSelectCategory(RuleCategory.ALL)
+                    if (state.bookmarkedOnly) onToggleBookmarkedOnly()
+                },
+                label = { Text(stringResource(RuleCategory.ALL.labelResId)) },
+                modifier = Modifier
+                    .heightIn(min = 48.dp)
+                    .testTag("chip_cat_${RuleCategory.ALL.key}"),
+            )
+            FilterChip(
+                selected = state.bookmarkedOnly,
+                onClick = onToggleBookmarkedOnly,
+                label = { Text(stringResource(R.string.filter_bookmarked_only)) },
+                modifier = Modifier
+                    .heightIn(min = 48.dp)
+                    .testTag("chip_bookmarked_only"),
+            )
+            RuleCategory.entries.filter { it != RuleCategory.ALL }.forEach { cat ->
                 FilterChip(
                     selected = state.selectedCategory == cat,
                     onClick = { onSelectCategory(cat) },
@@ -117,14 +136,6 @@ fun RuleDeckScreen(
                         .testTag("chip_cat_${cat.key}"),
                 )
             }
-            FilterChip(
-                selected = state.bookmarkedOnly,
-                onClick = onToggleBookmarkedOnly,
-                label = { Text(stringResource(R.string.filter_bookmarked_only)) },
-                modifier = Modifier
-                    .heightIn(min = 48.dp)
-                    .testTag("chip_bookmarked_only"),
-            )
         }
 
         Column(
