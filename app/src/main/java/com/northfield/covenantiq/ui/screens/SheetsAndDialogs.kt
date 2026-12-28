@@ -43,7 +43,6 @@ import com.northfield.covenantiq.domain.model.CcrSection
 import com.northfield.covenantiq.domain.model.ComplianceCaseType
 import com.northfield.covenantiq.domain.model.PropertyBinder
 import com.northfield.covenantiq.ui.CovenantUiState
-import com.northfield.covenantiq.ui.CovenantViewModel
 import com.northfield.covenantiq.ui.theme.MonoTabularTextStyle
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalComposeUiApi::class)
