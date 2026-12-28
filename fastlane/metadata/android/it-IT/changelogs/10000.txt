@@ -1,0 +1,1 @@
+Prima release 1.0.0 di CovenantIQ: ricerca offline FTS4 CC&amp;R, cronologia interattiva di correzione delle violazioni, checklist ARC, widget Glance, tile rapido, abbonamenti Pro e esaminatore multe Gemini 2.5 Flash.

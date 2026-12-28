@@ -1,0 +1,15 @@
+CovenantIQ è il compagno definitivo per i proprietari di immobili in comunità amministrate da HOA (Homeowners Association). Gestisci le tue regole CC&amp;R, monitora le scadenze di correzione delle violazioni e difenditi dalle multe ingiuste con l'intelligenza artificiale.
+
+FUNZIONALITÀ PRINCIPALI
+• Ricerca Testuale CC&amp;R Offline: Motore di ricerca full-text SQLite FTS4 per statuti, regolamenti e linee guida ARC senza bisogno di connessione internet.
+• Cronologia Interattiva di Correzione e Sanzioni: Monitora giorno per giorno i termini di correzione statutaria, le date delle udienze del consiglio e i countdown ARC di 45 giorni.
+• Checklist di Conformità e Prove: Tieni traccia di foto con timestamp, campioni di vernice e ricevute raccomandate con esportazione in CSV e Markdown.
+• Segnalibri e Note del Proprietario: Salva le sezioni chiave con note in linguaggio semplice e avvia la ricerca immediata tramite Widget Home Screen o Tile Rapido.
+
+COVENANTIQ PRO
+• Esaminatore Avvisi di Multa Multimodale (Gemini 2.5 Flash): Inquadra o carica un avviso di violazione per verificare le sezioni citate e generare una bozza di risposta formale.
+• Pacchetto PDF ARC e Prove di Contesa: Esporta un dossier PDF strutturato per le riunioni del consiglio.
+• Sincronizzazione Cloud e Multi-Proprietà: Confronta le regole di più proprietà e sincronizza i raccoglitori su tutti i tuoi dispositivi.
+
+GARANZIA DI PRIVACY
+I tuoi documenti rimangono sul tuo dispositivo per impostazione predefinita. Zero pubblicità e zero traccianti.

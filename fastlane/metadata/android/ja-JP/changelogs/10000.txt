@@ -1,0 +1,1 @@
+CovenantIQ 初回リリース 1.0.0: オフラインFTS4 CC&amp;R検索、インタラクティブ是正タイムライン、ARCチェックリスト、Glanceウィジェット、クイック設定タイル、Pro版決済、Gemini 2.5 Flash罰金エクスアミナー。

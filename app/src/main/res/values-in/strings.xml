@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CovenantIQ</string>
+    <string name="app_subtitle">Folio CC&amp;R HOA Warga</string>
+    <string name="widget_label">Tenggat Waktu CovenantIQ</string>
+    <string name="widget_description">Lacak jendela pemulihan pelanggaran HOA aktif dan tenggat waktu persetujuan otomatis ARC.</string>
+    <string name="widget_loading_subtitle">Memuat tenggat waktu pemulihan...</string>
+    <string name="widget_no_active_case">Aman — tidak ada jendela pemulihan aktif</string>
+    <string name="widget_days_left_format">%1$d hari lagi</string>
+    <string name="widget_overdue_format">%1$d hari melewati pemulihan</string>
+    <string name="tile_label">Pencarian Cepat CC&amp;R</string>
+    <string name="shortcut_search_short">Cari CC&amp;R</string>
+    <string name="shortcut_search_long">Cari anggaran rumah tangga HOA offline</string>
+    <string name="shortcut_compliance_short">Linimasa Pemulihan</string>
+    <string name="shortcut_compliance_long">Periksa jendela pemulihan pelanggaran &amp; checklist ARC</string>
+    <string name="shortcut_ai_short">Cek Denda</string>
+    <string name="shortcut_ai_long">Periksa silang surat denda HOA dengan AI</string>
+
+    <string name="nav_rule_deck">Dek Aturan</string>
+    <string name="nav_compliance">Kepatuhan</string>
+    <string name="nav_ai_binder">AI &amp; Binder</string>
+
+    <string name="cd_settings">Buka Pengaturan &amp; Sinkronisasi Cloud</string>
+    <string name="cd_clear_search">Hapus pencarian aturan</string>
+    <string name="cd_bookmark_rule">Alihkan bookmark aturan</string>
+    <string name="cd_close_sheet">Tutup panel</string>
+    <string name="cd_property_switcher">Ganti binder properti HOA</string>
+    <string name="cd_pro_badge">Fitur Pro</string>
+    <string name="cd_checklist_toggle">Alihkan langkah kepatuhan</string>
+
+    <string name="search_placeholder">Cari CC&amp;R, parkir, surya, STR, §4.2...</string>
+    <string name="filter_all">Semua Aturan</string>
+    <string name="filter_parking">Parkir</string>
+    <string name="filter_pets">Hewan Peliharaan</string>
+    <string name="filter_rentals">Sewa/STR</string>
+    <string name="filter_solar_ev">Solar &amp; EV</string>
+    <string name="filter_arc">ARC &amp; Cat</string>
+    <string name="filter_fines">Denda &amp; Sidang</string>
+    <string name="filter_bookmarked_only">Dibookmark</string>
+
+    <string name="rule_count_format">%1$d bagian terindeks</string>
+    <string name="empty_rules_title">Tidak ada bagian aturan yang cocok</string>
+    <string name="empty_rules_body">Coba kata kunci yang lebih luas seperti parkir, solar, sewa, pagar, atau impor PDF CC&amp;R HOA Anda.</string>
+    <string name="action_reset_filters">Reset Filter</string>
+    <string name="action_import_ccr">Impor PDF CC&amp;R</string>
+    <string name="action_export_markdown">Ekspor Kutipan (.md)</string>
+    <string name="action_log_violation">Lacak Pelanggaran / ARC</string>
+    <string name="action_save_note">Simpan Catatan Pemilik Rumah</string>
+    <string name="note_input_label">Catatan Pemilik Rumah Bahasa Sederhana</string>
+    <string name="note_input_hint">cth., Dikonfirmasi dengan dewan pada 12 Okt bahwa izin tamu berlaku 72 jam</string>
+    <string name="rule_detail_statutory_tag">Pemeriksaan Pengesampingan Hukum</string>
+
+    <string name="compliance_header">Pemulihan Pelanggaran &amp; Linimasa ARC</string>
+    <string name="compliance_new_case">Pemberitahuan Baru / ARC</string>
+    <string name="compliance_scrub_hint">Seret atau ketuk linimasa untuk memeriksa akumulasi denda harian</string>
+    <string name="compliance_day_format">Hari H+%1$d</string>
+    <string name="compliance_accrued_fine_format">Denda Terakumulasi: $%1$d</string>
+    <string name="compliance_status_in_cure">Dalam Jendela Pemulihan Hukum</string>
+    <string name="compliance_status_hearing">Sidang Dijadwalkan — Pulihkan Sekarang</string>
+    <string name="compliance_status_escalating">Sanksi Bertambah Setiap Hari</string>
+    <string name="compliance_status_arc_deemed">Layak Disetujui Otomatis ARC</string>
+    <string name="compliance_checklist_title">Checklist Kepatuhan &amp; Sengketa</string>
+    <string name="compliance_checklist_progress_format">%1$d dari %2$d langkah selesai</string>
+    <string name="compliance_export_csv">Ekspor Log (.csv)</string>
+    <string name="compliance_export_pdf">Ekspor PDF ARC/Sengketa (Pro)</string>
+
+    <string name="new_case_title">Tambah Pelanggaran atau Pengajuan ARC</string>
+    <string name="case_title_label">Judul Kasus</string>
+    <string name="case_section_label">Bagian CC&amp;R yang Dikutip</string>
+    <string name="case_type_violation">Jendela Pemulihan Pelanggaran</string>
+    <string name="case_type_arc">Jam Persetujuan Otomatis ARC</string>
+    <string name="case_cure_days_label">Jendela Pemulihan / Tinjauan (Hari)</string>
+    <string name="case_daily_fine_label">Denda Harian Setelah Jendela ($)</string>
+    <string name="case_save_action">Buat Pelacak Kepatuhan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete_case">Hapus Kasus</string>
+
+    <string name="ai_examiner_title">Pemeriksa Silang Denda &amp; CC&amp;R HOA</string>
+    <string name="ai_examiner_subtitle">Periksa surat pelanggaran terhadap anggaran rumah tangga terindeks dengan Gemini 2.5 Flash atau fallback offline.</string>
+    <string name="ai_notice_input_label">Teks atau Ringkasan Pemberitahuan Pelanggaran</string>
+    <string name="ai_notice_placeholder">Tempel teks surat denda, bagian yang dikutip, tenggat pemulihan, dan penalti harian...</string>
+    <string name="ai_btn_snap_photo">Ambil Foto Pemberitahuan</string>
+    <string name="ai_btn_pick_image">Pilih Gambar Pemberitahuan</string>
+    <string name="ai_btn_load_sample">Muat Contoh Pemberitahuan</string>
+    <string name="ai_btn_analyze">Periksa Silang Pemberitahuan</string>
+    <string name="ai_analyzing">Memeriksa silang bagian CC&amp;R...</string>
+    <string name="ai_result_summary">Putusan Aturan Bahasa Sederhana</string>
+    <string name="ai_result_citations">Bagian CC&amp;R yang Dikutip</string>
+    <string name="ai_result_letter">Surat Sidang Dewan / ARC yang Sopan</string>
+    <string name="ai_btn_copy_letter">Salin Surat Dewan</string>
+    <string name="ai_badge_live_gemini">Gemini 2.5 Flash Langsung</string>
+    <string name="ai_badge_offline_preview">Pemeriksaan Silang Deterministik Offline</string>
+
+    <string name="binder_tools_title">Binder Dokumen &amp; Preset Properti</string>
+    <string name="compare_properties_title">Perbandingan CC&amp;R Multi-Properti (Pro)</string>
+    <string name="add_property_label">Ganti atau Bandingkan Properti</string>
+
+    <string name="settings_title">Pengaturan, Penagihan &amp; Sinkronisasi Cloud</string>
+    <string name="settings_tier_free" formatted="false">Tingkat Gratis (FTS 100% Offline)</string>
+    <string name="settings_tier_pro">CovenantIQ Pro Aktif</string>
+    <string name="settings_upgrade_cta">Buka Kunci CovenantIQ Pro</string>
+    <string name="settings_dynamic_color">Warna Dinamis Material You</string>
+    <string name="settings_dynamic_color_sub">Timpa palet Organic Calm Sage dengan warna wallpaper sistem</string>
+    <string name="settings_cloud_sync_title">Sinkronisasi Cloud Co-Owner Rumah</string>
+    <string name="settings_cloud_sync_sub">Google Sign-In opsional + Sinkronisasi Firestore terisolasi tenant</string>
+    <string name="settings_sign_in_google">Masuk dengan Google</string>
+    <string name="settings_sign_out">Keluar</string>
+    <string name="settings_sync_now">Sinkronkan Binder Sekarang</string>
+    <string name="settings_pro_preview_toggle">Pratinjau Pro Pengembang / QA</string>
+    <string name="settings_pro_preview_sub">Uji pemeriksaan silang AI Pro, paket PDF &amp; perbandingan multi-properti offline</string>
+
+    <string name="paywall_title">Tingkatkan ke CovenantIQ Pro</string>
+    <string name="paywall_subtitle">Pertahanan surat denda multimodal penuh, paket sengketa ARC bermerek, dan sinkronisasi co-owner rumah.</string>
+    <string name="paywall_monthly">Paket Bulanan — $4.99/bln</string>
+    <string name="paywall_yearly">Paket Tahunan — $29.99/thn (Nilai Terbaik)</string>
+    <string name="paywall_lifetime">Buka Kunci Seumur Hidup — $49.99</string>
+    <string name="paywall_restore">Pulihkan Pembelian</string>
+    <string name="paywall_billing_offline">Play Billing tidak tersedia offline — gunakan Pratinjau Pro QA di Pengaturan untuk mengevaluasi alat Pro.</string>
+
+    <string name="feedback_note_saved">Catatan pemilik rumah disimpan offline</string>
+    <string name="feedback_exported_file">Mengekspor %1$s</string>
+    <string name="feedback_import_success">Mengindeks %1$d bagian dari %2$s</string>
+    <string name="feedback_import_error">Tidak dapat mengindeks file: %1$s</string>
+    <string name="feedback_copied">Disalin ke papan klip</string>
+    <string name="feedback_sync_complete">Binder cloud disinkronkan</string>
+    <string name="feedback_sync_local_only">Sinkronisasi cloud memerlukan Google Sign-In &amp; koneksi jaringan</string>
+</resources>

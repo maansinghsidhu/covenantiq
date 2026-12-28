@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CovenantIQ</string>
+    <string name="app_subtitle">Sivil HOA CC&amp;R Folyosu</string>
+    <string name="widget_label">CovenantIQ Son Tarihi</string>
+    <string name="widget_description">Aktif HOA ihlal giderme pencerelerini ve ARC otomatik onay sürelerini takip edin.</string>
+    <string name="widget_loading_subtitle">Giderme son tarihi yükleniyor...</string>
+    <string name="widget_no_active_case">Her şey temiz — aktif giderme penceresi yok</string>
+    <string name="widget_days_left_format">%1$d gün kaldı</string>
+    <string name="widget_overdue_format">Gidermeyi %1$d gün geçti</string>
+    <string name="tile_label">Hızlı CC&amp;R Araması</string>
+    <string name="shortcut_search_short">CC&amp;R Ara</string>
+    <string name="shortcut_search_long">Çevrimdışı endekslenmiş HOA tüzüğünü ara</string>
+    <string name="shortcut_compliance_short">Giderme Zaman Çizelgesi</string>
+    <string name="shortcut_compliance_long">İhlal giderme penceresini &amp; ARC kontrol listesini kontrol et</string>
+    <string name="shortcut_ai_short">Ceza Kontrolü</string>
+    <string name="shortcut_ai_long">HOA ceza bildirimini yapay zeka ile çapraz incele</string>
+
+    <string name="nav_rule_deck">Kural Destesi</string>
+    <string name="nav_compliance">Uyumluluk</string>
+    <string name="nav_ai_binder">Yapay Zeka &amp; Dosya</string>
+
+    <string name="cd_settings">Ayarları ve Bulut Senkronizasyonunu Aç</string>
+    <string name="cd_clear_search">Kural aramasını temizle</string>
+    <string name="cd_bookmark_rule">Kural yer işaretini aç/kapat</string>
+    <string name="cd_close_sheet">Paneli kapat</string>
+    <string name="cd_property_switcher">HOA mülk dosyasını değiştir</string>
+    <string name="cd_pro_badge">Pro özellik</string>
+    <string name="cd_checklist_toggle">Uyumluluk adımını aç/kapat</string>
+
+    <string name="search_placeholder">CC&amp;R, otopark, güneş enerjisi, STR, §4.2 ara...</string>
+    <string name="filter_all">Tüm Kurallar</string>
+    <string name="filter_parking">Otopark</string>
+    <string name="filter_pets">Evcil Hayvanlar</string>
+    <string name="filter_rentals">Kiralama/STR</string>
+    <string name="filter_solar_ev">Güneş &amp; EV</string>
+    <string name="filter_arc">ARC &amp; Boya</string>
+    <string name="filter_fines">Cezalar &amp; Duruşmalar</string>
+    <string name="filter_bookmarked_only">Yer İşaretli</string>
+
+    <string name="rule_count_format">%1$d endekslenmiş bölüm</string>
+    <string name="empty_rules_title">Eşleşen tüzük bölümü yok</string>
+    <string name="empty_rules_body">Otopark, güneş enerjisi, kira, çit gibi daha geniş anahtar kelimeler deneyin veya HOA CC&amp;R PDF\'inizi içe aktarın.</string>
+    <string name="action_reset_filters">Filtreleri Sıfırla</string>
+    <string name="action_import_ccr">CC&amp;R PDF İçe Aktar</string>
+    <string name="action_export_markdown">Alıntıları Dışa Aktar (.md)</string>
+    <string name="action_log_violation">İhlal / ARC Takip Et</string>
+    <string name="action_save_note">Ev Sahibi Notunu Kaydet</string>
+    <string name="note_input_label">Sade Türkçe Ev Sahibi Notu</string>
+    <string name="note_input_hint">örn., Misafir geçişlerinin 72 saat sürdüğü 12 Eki\'de kurul ile doğrulandı</string>
+    <string name="rule_detail_statutory_tag">Yasal Muafiyet Kontrolü</string>
+
+    <string name="compliance_header">İhlal Giderme &amp; ARC Zaman Çizelgesi</string>
+    <string name="compliance_new_case">Yeni Bildirim / ARC</string>
+    <string name="compliance_scrub_hint">Günlük ceza birikimini incelemek için zaman çizelgesini sürükleyin veya dokunun</string>
+    <string name="compliance_day_format">Gün G+%1$d</string>
+    <string name="compliance_accrued_fine_format">Tahakkuk Eden Ceza: $%1$d</string>
+    <string name="compliance_status_in_cure">Yasal Giderme Penceresi İçinde</string>
+    <string name="compliance_status_hearing">Duruşma Planlandı — Şimdi Giderin</string>
+    <string name="compliance_status_escalating">Ceza Günlük Artıyor</string>
+    <string name="compliance_status_arc_deemed">ARC Otomatik Onaya Uygun</string>
+    <string name="compliance_checklist_title">Uyumluluk &amp; İtiraz Kontrol Listesi</string>
+    <string name="compliance_checklist_progress_format">%2$d adımın %1$d tanesi tamamlandı</string>
+    <string name="compliance_export_csv">Günlüğü Dışa Aktar (.csv)</string>
+    <string name="compliance_export_pdf">ARC/İtiraz PDF Dışa Aktar (Pro)</string>
+
+    <string name="new_case_title">İhlal veya ARC Başvurusu Ekle</string>
+    <string name="case_title_label">Dava Başlığı</string>
+    <string name="case_section_label">Atıfta Bulunulan CC&amp;R Bölümü</string>
+    <string name="case_type_violation">İhlal Giderme Penceresi</string>
+    <string name="case_type_arc">ARC Otomatik Onay Saati</string>
+    <string name="case_cure_days_label">Giderme / İnceleme Penceresi (Gün)</string>
+    <string name="case_daily_fine_label">Pencereden Sonra Günlük Ceza ($)</string>
+    <string name="case_save_action">Uyumluluk Takipçisi Oluştur</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_delete_case">Davayı Kaldır</string>
+
+    <string name="ai_examiner_title">HOA Ceza &amp; CC&amp;R Çapraz İnceleyicisi</string>
+    <string name="ai_examiner_subtitle">Gemini 2.5 Flash veya çevrimdışı yedek ile ihlal mektuplarını endekslenmiş tüzüklerinize karşı çapraz kontrol edin.</string>
+    <string name="ai_notice_input_label">İhlal Bildirimi Metni veya Özeti</string>
+    <string name="ai_notice_placeholder">Ceza bildirimi metnini, atıfta bulunulan bölümü, giderme son tarihini ve günlük cezayı yapıştırın...</string>
+    <string name="ai_btn_snap_photo">Bildirim Fotoğrafı Çek</string>
+    <string name="ai_btn_pick_image">Bildirim Resmi Seç</string>
+    <string name="ai_btn_load_sample">Örnek Bildirim Yükle</string>
+    <string name="ai_btn_analyze">Bildirimi Çapraz İncele</string>
+    <string name="ai_analyzing">CC&amp;R bölümleri çapraz inceleniyor...</string>
+    <string name="ai_result_summary">Sade Türkçe Kural Kararı</string>
+    <string name="ai_result_citations">Atıfta Bulunulan CC&amp;R Bölümleri</string>
+    <string name="ai_result_letter">Kibar Kurul Duruşması / ARC Mektubu</string>
+    <string name="ai_btn_copy_letter">Kurul Mektubunu Kopyala</string>
+    <string name="ai_badge_live_gemini">Canlı Gemini 2.5 Flash</string>
+    <string name="ai_badge_offline_preview">Çevrimdışı Deterministik Çapraz Kontrol</string>
+
+    <string name="binder_tools_title">Belge Dosyası &amp; Mülk Ön Ayarları</string>
+    <string name="compare_properties_title">Çoklu Mülk CC&amp;R Karşılaştırması (Pro)</string>
+    <string name="add_property_label">Mülk Değiştir veya Karşılaştır</string>
+
+    <string name="settings_title">Ayarlar, Faturalandırma &amp; Bulut Senkronizasyonu</string>
+    <string name="settings_tier_free" formatted="false">Ücretsiz Katman (%100 Çevrimdışı FTS)</string>
+    <string name="settings_tier_pro">CovenantIQ Pro Aktif</string>
+    <string name="settings_upgrade_cta">CovenantIQ Pro\'nun Kilidini Aç</string>
+    <string name="settings_dynamic_color">Material You Dinamik Renk</string>
+    <string name="settings_dynamic_color_sub">Organik Sakin Adaçayı paletini sistem duvar kağıdı renkleriyle geçersiz kıl</string>
+    <string name="settings_cloud_sync_title">Hane Ortak Sahibi Bulut Senkronizasyonu</string>
+    <string name="settings_cloud_sync_sub">İsteğe bağlı Google ile Giriş + Kiracı izole Firestore senkronizasyonu</string>
+    <string name="settings_sign_in_google">Google ile Giriş Yap</string>
+    <string name="settings_sign_out">Çıkış Yap</string>
+    <string name="settings_sync_now">Dosyayı Şimdi Senkronize Et</string>
+    <string name="settings_pro_preview_toggle">Geliştirici / QA Pro Önizlemesi</string>
+    <string name="settings_pro_preview_sub">Pro AI çapraz kontrolünü, PDF paketini &amp; çoklu mülk karşılaştırmasını çevrimdışı test edin</string>
+
+    <string name="paywall_title">CovenantIQ Pro\'ya Yükselt</string>
+    <string name="paywall_subtitle">Tam multimodal ceza bildirimi savunması, markalı ARC itiraz paketleri ve hane ortak sahibi senkronizasyonu.</string>
+    <string name="paywall_monthly">Aylık Plan — $4.99/ay</string>
+    <string name="paywall_yearly">Yıllık Plan — $29.99/yıl (En İyi Değer)</string>
+    <string name="paywall_lifetime">Ömür Boyu Kilit Açma — $49.99</string>
+    <string name="paywall_restore">Satın Alımları Geri Yükle</string>
+    <string name="paywall_billing_offline">Play Billing çevrimdışı kullanılamıyor — Pro araçlarını değerlendirmek için Ayarlar\'da QA Pro Önizlemesini kullanın.</string>
+
+    <string name="feedback_note_saved">Ev sahibi notu çevrimdışı kaydedildi</string>
+    <string name="feedback_exported_file">%1$s dışa aktarıldı</string>
+    <string name="feedback_import_success">%2$s içinden %1$d bölüm endekslendi</string>
+    <string name="feedback_import_error">Dosya endekslenemedi: %1$s</string>
+    <string name="feedback_copied">Panoya kopyalandı</string>
+    <string name="feedback_sync_complete">Bulut dosyası senkronize edildi</string>
+    <string name="feedback_sync_local_only">Bulut senkronizasyonu Google ile Giriş &amp; ağ bağlantısı gerektirir</string>
+</resources>

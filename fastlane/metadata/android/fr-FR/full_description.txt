@@ -1,0 +1,17 @@
+Recherchez dans les CC&Rs, règlements et directives architecturales de HOA de 100 pages en quelques secondes — 100 % hors ligne, sans connexion obligatoire et sans publicité.
+
+CovenantIQ transforme les documents denses des associations de propriétaires en un recueil de règles indexé et en un journal de conformité pour vous permettre de vérifier les avis d'amende, de protéger les délais de régularisation statutaires et de préparer vos dossiers de révision architecturale (ARC) en toute confiance.
+
+FONCTIONNALITÉS HORS LIGNE ESSENTIELLES (GRATUIT)
+• Recueil de règles CC&R en texte intégral instantané : Importez des fichiers PDF ou texte de CC&Rs et règlements de HOA dans un index SQLite sur l'appareil, organisé par Stationnement, Animaux, Locations/STR, Solaire et EV, ARC et Peinture, et Amendes et Audiences.
+• Chronologie interactive de l'escalade des amendes et de la régularisation : Suivez au jour le jour les délais de régularisation statutaires, les dates d'audiences du conseil, les courbes de pénalités journalières et les comptes à rebours d'approbation automatique ARC de 45 jours.
+• Liste de contrôle de conformité et de preuves : Suivez les photos horodatées, les vérifications d'échantillons de couleurs et les accusés de réception postaux avec des exportations d'extraits en Markdown et des fichiers CSV sécurisés pour les formules.
+• Favoris et notes de propriétaire : Enregistrez les sections clés avec des notes en langage clair et lancez des recherches instantanées depuis la vignette de paramètres rapides Android ou le widget d'écran d'accueil Glance.
+
+COVENANTIQ PRO
+• Vérificateur croisé multimodal des avis d'amende (Gemini 2.5 Flash) : Prenez une photo ou collez un avis d'infraction pour vérifier les sections de CC&R citées, repérer les avis d'audience manquants et rédiger une lettre de réponse polie au conseil de la HOA.
+• Dossier PDF de preuves de litige et ARC personnalisé : Exportez un dossier PDF structuré avec vérification de la liste de contrôle et extraits de règlements cités.
+• Comparaison multi-propriété et synchronisation cloud pour co-propriétaires : Comparez les règles de HOA côte à côte et synchronisez vos dossiers entre les appareils de votre foyer via une connexion Google optionnelle.
+
+PROMESSE DE CONFIDENTIALITÉ
+Vos documents et chronologies de conformité restent sur votre appareil par défaut. Zéro publicité, zéro traqueur comportemental et aucun mur d'inscription obligatoire.

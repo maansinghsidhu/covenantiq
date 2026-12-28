@@ -1,0 +1,17 @@
+Pesquise CC&Rs, estatutos e diretrizes arquitetônicas de HOA de 100 páginas em segundos — 100% offline, sem login obrigatório e sem anúncios.
+
+O CovenantIQ transforma documentos densos de associações de proprietários em um conjunto de regras indexado e um registro de conformidade para que você possa verificar avisos de multas, proteger prazos estatutários de cura e preparar submissões de revisão arquitetônica (ARC) com total confiança.
+
+RECURSOS OFFLINE PRINCIPAIS (GRÁTIS)
+• Conjunto de regras CC&R de texto completo instantâneo: Importe arquivos PDF ou de texto de CC&Rs e estatutos de HOA para um índice SQLite de texto completo no dispositivo, organizado por Estacionamento, Animais, Aluguéis/STR, Solar e EV, ARC e Pintura, e Multas e Audiências.
+• Cronograma interativo de escalonamento de multas e cura: Acompanhe dia a dia os prazos estatutários de cura, datas de audiências do conselho, curvas de penalidade diária e contagens regressivas de aprovação automática ARC de 45 dias.
+• Lista de verificação de conformidade e evidências: Monitore fotos com carimbo de data/hora, verificações de amostras de cores e recibos de correio certificado com exportações de trechos em Markdown e CSV seguro para fórmulas.
+• Favoritos e notas do proprietário: Salve seções importantes com notas em linguagem simples e inicie buscas instantâneas a partir do bloco de configurações rápidas do Android ou do widget de tela inicial Glance.
+
+COVENANTIQ PRO
+• Verificador cruzado multimodal de avisos de multas (Gemini 2.5 Flash): Tire uma foto ou cole uma notificação de infração para verificar as seções de CC&R citadas, detectar avisos de audiência ausentes e redigir uma carta de resposta educada à diretoria da HOA.
+• Pacote PDF de evidências de disputa e ARC com marca: Exporte um dossiê PDF estruturado com verificação de lista de verificação e trechos de estatutos citados.
+• Comparação multipropriedade e sincronização em nuvem para co-proprietários: Compare regras de HOA lado a lado e sincronize pastas entre dispositivos domésticos via login opcional do Google.
+
+PROMESSA DE PRIVACIDADE
+Seus documentos e cronogramas de conformidade permanecem no seu dispositivo por padrão. Sem anúncios, sem rastreadores comportamentais e sem mural de cadastro obrigatório.

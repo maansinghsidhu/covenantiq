@@ -1,0 +1,17 @@
+100 sayfalık HOA CC&R'leri, tüzükleri ve mimari yönergeleri saniyeler içinde arayın—%100 çevrimdışı, zorunlu giriş yok ve reklam yok.
+
+CovenantIQ, yoğun ev sahipleri derneği PDF'lerini aranabilir bir kural destesine ve uyumluluk dosyasına dönüştürür; böylece ceza bildirimlerini doğrulayabilir, yasal giderme pencerelerini koruyabilir ve mimari inceleme (ARC) başvurularını güvenle hazırlayabilirsiniz.
+
+TEMEL ÇEVRİMDIŞI ÖZELLİKLER (ÜCRETSİZ)
+• Anında Tam Metin CC&R Kural Destesi: Otopark, Evcil Hayvanlar, Kiralama/STR, Güneş & EV, ARC & Boya, ve Cezalar & Duruşmalar olarak düzenlenen cihaz içi SQLite tam metin indeksine HOA CC&R ve tüzük PDF'lerini veya metin dosyalarını aktarın.
+• Etkileşimli Ceza Eskalasyonu & Giderme Zaman Çizelgesi: Yasal giderme pencereleri, kurul duruşma tarihleri, günlük ceza eğrileri ve 45 günlük ARC otomatik onay geri sayımı üzerinde günden güne gezinin.
+• Uyumluluk & Kanıt Kontrol Listesi: Markdown alıntıları ve formül güvenli CSV dışa aktarımlarıyla zaman damgalı fotoğrafları, renk numune kontrollerini ve taahhütlü posta makbuzlarını takip edin.
+• Ev Sahibi Yer İşaretleri & Notları: Sade Türkçe notlarla temel bölümleri kaydedin ve Android Hızlı Ayarlar Döşemesi veya Ana Ekran Glance Bileşeni'nden anında arama başlatın.
+
+COVENANTIQ PRO
+• Multimodal Ceza Bildirimi Çapraz İnceleyicisi (Gemini 2.5 Flash): Atıfta bulunulan CC&R bölümlerini doğrulamak, eksik duruşma bildirimlerini fark etmek ve kibar bir HOA kurul yanıt mektubu taslağı hazırlamak için bir fotoğraf çekin veya ihlal mektubu yapıştırın.
+• Markalı ARC & İtiraz Kanıtı PDF Paketi: Kontrol listesi doğrulaması ve alıntılanan tüzük alıntıları ile yapılandırılmış bir PDF dosyası dışa aktarın.
+• Çoklu Mülk Karşılaştırması & Ortak Sahip Bulut Senkronizasyonu: HOA kurallarını yan yana karşılaştırın ve isteğe bağlı Google ile Giriş aracılığıyla dosyaları hane halkı cihazları arasında senkronize edin.
+
+GİZLİLİK SÖZÜ
+Belgeleriniz ve uyumluluk zaman çizelgeniz varsayılan olarak cihazınızda kalır. Reklam yok, davranışsal izleyici yok ve zorunlu kayıt duvarı yok.

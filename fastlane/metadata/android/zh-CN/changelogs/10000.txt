@@ -1,0 +1,1 @@
+CovenantIQ 1.0.0 首发版本：离线 FTS4 CC&amp;R 搜索、互动违规整改时间轴、ARC 检查清单、Glance 小组件、快捷磁贴、Pro 订阅及 Gemini 2.5 Flash 罚单审查器。

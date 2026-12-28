@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CovenantIQ</string>
+    <string name="app_subtitle">Civic HOA CC&amp;R Folio</string>
+    <string name="widget_label">CovenantIQ Deadline</string>
+    <string name="widget_description">Track active HOA violation cure windows and ARC deemed-approved deadlines.</string>
+    <string name="widget_loading_subtitle">Loading cure deadline...</string>
+    <string name="widget_no_active_case">All clear — no active cure windows</string>
+    <string name="widget_days_left_format">%1$d days left</string>
+    <string name="widget_overdue_format">%1$d days past cure</string>
+    <string name="tile_label">Quick CC&amp;R Lookup</string>
+    <string name="shortcut_search_short">Search CC&amp;Rs</string>
+    <string name="shortcut_search_long">Search indexed HOA bylaws offline</string>
+    <string name="shortcut_compliance_short">Cure Timeline</string>
+    <string name="shortcut_compliance_long">Check violation cure window &amp; ARC checklist</string>
+    <string name="shortcut_ai_short">Fine Check</string>
+    <string name="shortcut_ai_long">Cross-examine HOA fine notice with AI</string>
+
+    <string name="nav_rule_deck">Rule Deck</string>
+    <string name="nav_compliance">Compliance</string>
+    <string name="nav_ai_binder">AI &amp; Binder</string>
+
+    <string name="cd_settings">Open Settings and Cloud Sync</string>
+    <string name="cd_clear_search">Clear rule search</string>
+    <string name="cd_bookmark_rule">Toggle rule bookmark</string>
+    <string name="cd_close_sheet">Close panel</string>
+    <string name="cd_property_switcher">Switch HOA property binder</string>
+    <string name="cd_pro_badge">Pro feature</string>
+    <string name="cd_checklist_toggle">Toggle compliance step</string>
+
+    <string name="search_placeholder">Search CC&amp;Rs, parking, solar, STR, §4.2...</string>
+    <string name="filter_all">All Rules</string>
+    <string name="filter_parking">Parking</string>
+    <string name="filter_pets">Pets</string>
+    <string name="filter_rentals">Rentals/STR</string>
+    <string name="filter_solar_ev">Solar &amp; EV</string>
+    <string name="filter_arc">ARC &amp; Paint</string>
+    <string name="filter_fines">Fines &amp; Hearings</string>
+    <string name="filter_bookmarked_only">Bookmarked</string>
+
+    <string name="rule_count_format">%1$d indexed sections</string>
+    <string name="empty_rules_title">No matching bylaw sections</string>
+    <string name="empty_rules_body">Try broader keywords like parking, solar, lease, fence, or import your HOA CC&amp;R PDF.</string>
+    <string name="action_reset_filters">Reset Filters</string>
+    <string name="action_import_ccr">Import CC&amp;R PDF</string>
+    <string name="action_export_markdown">Export Excerpts (.md)</string>
+    <string name="action_log_violation">Track Violation / ARC</string>
+    <string name="action_save_note">Save Homeowner Note</string>
+    <string name="note_input_label">Plain-English Homeowner Note</string>
+    <string name="note_input_hint">e.g., Confirmed with board on Oct 12 that guest passes last 72h</string>
+    <string name="rule_detail_statutory_tag">Statutory Override Check</string>
+
+    <string name="compliance_header">Violation Cure &amp; ARC Timeline</string>
+    <string name="compliance_new_case">New Notice / ARC</string>
+    <string name="compliance_scrub_hint">Drag or tap timeline to inspect day-by-day fine accrual</string>
+    <string name="compliance_day_format">Day D+%1$d</string>
+    <string name="compliance_accrued_fine_format">Accrued Fine: $%1$d</string>
+    <string name="compliance_status_in_cure">Within Statutory Cure Window</string>
+    <string name="compliance_status_hearing">Hearing Scheduled — Cure Now</string>
+    <string name="compliance_status_escalating">Penalty Accruing Daily</string>
+    <string name="compliance_status_arc_deemed">ARC Auto-Approval Eligible</string>
+    <string name="compliance_checklist_title">Compliance &amp; Dispute Checklist</string>
+    <string name="compliance_checklist_progress_format">%1$d of %2$d steps completed</string>
+    <string name="compliance_export_csv">Export Log (.csv)</string>
+    <string name="compliance_export_pdf">Export ARC/Dispute PDF (Pro)</string>
+
+    <string name="new_case_title">Add Violation or ARC Filing</string>
+    <string name="case_title_label">Case Title</string>
+    <string name="case_section_label">Cited CC&amp;R Section</string>
+    <string name="case_type_violation">Violation Cure Window</string>
+    <string name="case_type_arc">ARC Deemed-Approved Clock</string>
+    <string name="case_cure_days_label">Cure / Review Window (Days)</string>
+    <string name="case_daily_fine_label">Daily Fine After Window ($)</string>
+    <string name="case_save_action">Create Compliance Tracker</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete_case">Remove Case</string>
+
+    <string name="ai_examiner_title">HOA Fine &amp; CC&amp;R Cross-Examiner</string>
+    <string name="ai_examiner_subtitle">Cross-check violation letters against your indexed bylaws with Gemini 2.5 Flash or offline fallback.</string>
+    <string name="ai_notice_input_label">Violation Notice Text or Summary</string>
+    <string name="ai_notice_placeholder">Paste fine notice text, section cited, cure deadline, and daily penalty...</string>
+    <string name="ai_btn_snap_photo">Snap Notice Photo</string>
+    <string name="ai_btn_pick_image">Pick Notice Image</string>
+    <string name="ai_btn_load_sample">Load Sample Notice</string>
+    <string name="ai_btn_analyze">Cross-Examine Notice</string>
+    <string name="ai_analyzing">Cross-examining CC&amp;R sections...</string>
+    <string name="ai_result_summary">Plain-English Rule Verdict</string>
+    <string name="ai_result_citations">Cited CC&amp;R Sections</string>
+    <string name="ai_result_letter">Polite Board Hearing / ARC Letter</string>
+    <string name="ai_btn_copy_letter">Copy Board Letter</string>
+    <string name="ai_badge_live_gemini">Live Gemini 2.5 Flash</string>
+    <string name="ai_badge_offline_preview">Offline Deterministic Cross-Check</string>
+
+    <string name="binder_tools_title">Document Binder &amp; Property Presets</string>
+    <string name="compare_properties_title">Multi-Property CC&amp;R Comparison (Pro)</string>
+    <string name="add_property_label">Switch or Compare Property</string>
+
+    <string name="settings_title">Settings, Billing &amp; Cloud Sync</string>
+    <string name="settings_tier_free" formatted="false">Free Tier (100% Offline FTS)</string>
+    <string name="settings_tier_pro">CovenantIQ Pro Active</string>
+    <string name="settings_upgrade_cta">Unlock CovenantIQ Pro</string>
+    <string name="settings_dynamic_color">Material You Dynamic Color</string>
+    <string name="settings_dynamic_color_sub">Override Organic Calm Sage palette with system wallpaper colors</string>
+    <string name="settings_cloud_sync_title">Household Co-Owner Cloud Sync</string>
+    <string name="settings_cloud_sync_sub">Optional Google Sign-In + Tenant-isolated Firestore sync</string>
+    <string name="settings_sign_in_google">Sign in with Google</string>
+    <string name="settings_sign_out">Sign Out</string>
+    <string name="settings_sync_now">Sync Binder Now</string>
+    <string name="settings_pro_preview_toggle">Developer / QA Pro Preview</string>
+    <string name="settings_pro_preview_sub">Test Pro AI cross-check, PDF packet &amp; multi-property compare offline</string>
+
+    <string name="paywall_title">Upgrade to CovenantIQ Pro</string>
+    <string name="paywall_subtitle">Full multimodal fine-notice defense, branded ARC dispute packets, and household co-owner sync.</string>
+    <string name="paywall_monthly">Monthly Plan — $4.99/mo</string>
+    <string name="paywall_yearly">Annual Plan — $29.99/yr (Best Value)</string>
+    <string name="paywall_lifetime">Lifetime Unlock — $49.99</string>
+    <string name="paywall_restore">Restore Purchases</string>
+    <string name="paywall_billing_offline">Play Billing unavailable offline — use QA Pro Preview in Settings to evaluate Pro tools.</string>
+
+    <string name="feedback_note_saved">Homeowner note saved offline</string>
+    <string name="feedback_exported_file">Exported %1$s</string>
+    <string name="feedback_import_success">Indexed %1$d sections from %2$s</string>
+    <string name="feedback_import_error">Could not index file: %1$s</string>
+    <string name="feedback_copied">Copied to clipboard</string>
+    <string name="feedback_sync_complete">Cloud binder synced</string>
+    <string name="feedback_sync_local_only">Cloud sync requires Google Sign-In &amp; network connection</string>
+</resources>

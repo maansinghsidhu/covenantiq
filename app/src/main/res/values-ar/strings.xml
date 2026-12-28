@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CovenantIQ</string>
+    <string name="app_subtitle">ملف قواعد الجمعية السكنية (HOA)</string>
+    <string name="widget_label">مهلة CovenantIQ</string>
+    <string name="widget_description">تتبع نوافذ علاج مخالفات الجمعية السكنية النشطة ومهل الموافقة التلقائية للتصميم (ARC).</string>
+    <string name="widget_loading_subtitle">جاري تحميل مهلة العلاج...</string>
+    <string name="widget_no_active_case">الوضع سليم — لا توجد نوافذ علاج نشطة</string>
+    <string name="widget_days_left_format">متبقي %1$d يوم</string>
+    <string name="widget_overdue_format">متأخر عن مهلة العلاج بـ %1$d يوم</string>
+    <string name="tile_label">بحث سريع في القواعد</string>
+    <string name="shortcut_search_short">بحث القواعد</string>
+    <string name="shortcut_search_long">بحث في لوائح الجمعية المؤرشفة بدون إنترنت</string>
+    <string name="shortcut_compliance_short">الجدول الزمني للعلاج</string>
+    <string name="shortcut_compliance_long">التحقق من نافذة علاج المخالفات وقائمة مراجعة ARC</string>
+    <string name="shortcut_ai_short">فحص الغرامة</string>
+    <string name="shortcut_ai_long">فحص إشعار غرامة الجمعية السكنية بالذكاء الاصطناعي</string>
+
+    <string name="nav_rule_deck">حزمة القواعد</string>
+    <string name="nav_compliance">الامتثال</string>
+    <string name="nav_ai_binder">الذكاء الاصطناعي والمجلد</string>
+
+    <string name="cd_settings">فتح الإعدادات ومزامنة السحاب</string>
+    <string name="cd_clear_search">مسح بحث القواعد</string>
+    <string name="cd_bookmark_rule">تبديل الإشارة المرجعية للقاعدة</string>
+    <string name="cd_close_sheet">إغلاق اللوحة</string>
+    <string name="cd_property_switcher">تبديل مجلد عقار الجمعية السكنية</string>
+    <string name="cd_pro_badge">ميزة احترافية</string>
+    <string name="cd_checklist_toggle">تبديل خطوة الامتثال</string>
+
+    <string name="search_placeholder">البحث في اللوائح، وقوف السيارات، الطاقة الشمسية، §4.2...</string>
+    <string name="filter_all">جميع القواعد</string>
+    <string name="filter_parking">مواقف السيارات</string>
+    <string name="filter_pets">الحيوانات الأليفة</string>
+    <string name="filter_rentals">الإيجارات / قصيرة الأجل</string>
+    <string name="filter_solar_ev">الطاقة الشمسية والسيارات الكهربائية</string>
+    <string name="filter_arc">اللجنة الهندسية والطلاء</string>
+    <string name="filter_fines">الغرامات والجلسات</string>
+    <string name="filter_bookmarked_only">المحفوظة</string>
+
+    <string name="rule_count_format">%1$d قسم مؤرشف</string>
+    <string name="empty_rules_title">لا توجد أقسام مطابقة للوائح</string>
+    <string name="empty_rules_body">جرب كلمات مفتاحية أوسع مثل مواقف سيارات، طاقة شمسية، إيجار، سياج، أو استورد ملف PDF الخاص بلوائح الجمعية.</string>
+    <string name="action_reset_filters">إعادة ضبط المرشحات</string>
+    <string name="action_import_ccr">استيراد ملف القواعد (PDF)</string>
+    <string name="action_export_markdown">تصدير المقتطفات (.md)</string>
+    <string name="action_log_violation">تتبع المخالفة / اللجنة الهندسية</string>
+    <string name="action_save_note">حفظ ملاحظة مالك المنزل</string>
+    <string name="note_input_label">ملاحظة مالك المنزل بلغة مبسطة</string>
+    <string name="note_input_hint">مثال: تم التأكيد مع المجلس في 12 أكتوبر أن تصاريح الزوار سارية لـ 72 ساعة</string>
+    <string name="rule_detail_statutory_tag">فحص التعارض مع القانون</string>
+
+    <string name="compliance_header">علاج المخالفات والجدول الزمني للجنة</string>
+    <string name="compliance_new_case">إشعار جديد / لجنة هندسية</string>
+    <string name="compliance_scrub_hint">اسحب أو انقر على الجدول الزمني لفحص تراكم الغرامات اليومية</string>
+    <string name="compliance_day_format">اليوم +%1$d</string>
+    <string name="compliance_accrued_fine_format">الغرامة المتراكمة: $%1$d</string>
+    <string name="compliance_status_in_cure">ضمن نافذة العلاج القانونية</string>
+    <string name="compliance_status_hearing">موعد جلسة الاستماع مقترح — عالج الآن</string>
+    <string name="compliance_status_escalating">العقوبة تتصاعد يومياً</string>
+    <string name="compliance_status_arc_deemed">مؤهل للموافقة التلقائية للجنة</string>
+    <string name="compliance_checklist_title">قائمة مراجعة الامتثال والنزاع</string>
+    <string name="compliance_checklist_progress_format">تم إنجاز %1$d من %2$d خطوات</string>
+    <string name="compliance_export_csv">تصدير السجل (.csv)</string>
+    <string name="compliance_export_pdf">تصدير ملف PDF للنزاع (Pro)</string>
+
+    <string name="new_case_title">إضافة مخالفة أو طلب لجنة هندسية</string>
+    <string name="case_title_label">عنوان الحالة</string>
+    <string name="case_section_label">قسم اللوائح الاستشهادي</string>
+    <string name="case_type_violation">نافذة علاج المخالفة</string>
+    <string name="case_type_arc">عداد الموافقة التلقائية للجنة</string>
+    <string name="case_cure_days_label">نافذة العلاج / المراجعة (أيام)</string>
+    <string name="case_daily_fine_label">الغرامة اليومية بعد انتهاء النافذة ($)</string>
+    <string name="case_save_action">إنشاء متتبع الامتثال</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete_case">إزالة الحالة</string>
+
+    <string name="ai_examiner_title">فاحص غرامات ولوائح الجمعية بالذكاء الاصطناعي</string>
+    <string name="ai_examiner_subtitle">افحص خطابات المخالفات مقابل لوائحك المؤرشفة باستخدام نموذج Gemini 2.5 Flash أو البديل المحلي.</string>
+    <string name="ai_notice_input_label">نص إشعار المخالفة أو ملخصه</string>
+    <string name="ai_notice_placeholder">الصق نص إشعار الغرامة، القسم المذكور، مهلة العلاج، والجزاء اليومي...</string>
+    <string name="ai_btn_snap_photo">التقاط صورة الإشعار</string>
+    <string name="ai_btn_pick_image">اختيار صورة الإشعار</string>
+    <string name="ai_btn_load_sample">تحميل إشعار نموذجي</string>
+    <string name="ai_btn_analyze">فحص الإشعار</string>
+    <string name="ai_analyzing">جاري فحص أقسام اللوائح...</string>
+    <string name="ai_result_summary">الحكم القانوني بلغة مبسطة</string>
+    <string name="ai_result_citations">أقسام اللوائح المستشهاد بها</string>
+    <string name="ai_result_letter">خطاب مهذب لمجلس الإدارة / اللجنة</string>
+    <string name="ai_btn_copy_letter">نسخ خطاب المجلس</string>
+    <string name="ai_badge_live_gemini">نموذج Gemini 2.5 Flash المباشر</string>
+    <string name="ai_badge_offline_preview">فحص محلي حتمي بدون إنترنت</string>
+
+    <string name="binder_tools_title">مجلد المستندات وإعدادات العقارات</string>
+    <string name="compare_properties_title">مقارنة اللوائح بين عدة عقارات (Pro)</string>
+    <string name="add_property_label">تبديل أو مقارنة العقار</string>
+
+    <string name="settings_title">الإعدادات والاشتراكات ومزامنة السحاب</string>
+    <string name="settings_tier_free" formatted="false">النسخة المجانية (بحث محلي كامل)</string>
+    <string name="settings_tier_pro">نسخة CovenantIQ Pro مفعلة</string>
+    <string name="settings_upgrade_cta">فتح نسخة CovenantIQ Pro</string>
+    <string name="settings_dynamic_color">الألوان الديناميكية (Material You)</string>
+    <string name="settings_dynamic_color_sub">استبدال لوحة الألوان بألوان خلفية النظام</string>
+    <string name="settings_cloud_sync_title">مزامنة سحابية للشركاء بالسكن</string>
+    <string name="settings_cloud_sync_sub">تسجيل دخول Google اختياري + قاعدة بيانات سحابية معزولة</string>
+    <string name="settings_sign_in_google">تسجيل الدخول باستخدام Google</string>
+    <string name="settings_sign_out">تسجيل الخروج</string>
+    <string name="settings_sync_now">مزامنة المجلد الآن</string>
+    <string name="settings_pro_preview_toggle">معاينة المطور / الجودة Pro</string>
+    <string name="settings_pro_preview_sub">اختبار فحص الذكاء الاصطناعي وتقارير PDF بدون إنترنت</string>
+
+    <string name="paywall_title">الترقية إلى CovenantIQ Pro</string>
+    <string name="paywall_subtitle">دفاع كامل ضد غرامات المخالفات، حزم نزاعات هندسية معتمدة، ومزامنة سحابية عائلية.</string>
+    <string name="paywall_monthly">الخطة الشهرية — $4.99 / شهرياً</string>
+    <string name="paywall_yearly">الخطة السنوية — $29.99 / سنوياً (الأفضل توفيراً)</string>
+    <string name="paywall_lifetime">فتح مدى الحياة — $49.99</string>
+    <string name="paywall_restore">استعادة المشتريات</string>
+    <string name="paywall_billing_offline">متجر Google Play غير متوفر حالياً — استخدم معاينة Pro في الإعدادات للاختبار.</string>
+
+    <string name="feedback_note_saved">تم حفظ ملاحظة مالك المنزل محلياً</string>
+    <string name="feedback_exported_file">تم تصدير %1$s</string>
+    <string name="feedback_import_success">تمت فهرسة %1$d قسم من %2$s</string>
+    <string name="feedback_import_error">تعذر فهرسة الملف: %1$s</string>
+    <string name="feedback_copied">تم النسخ إلى الحافظة</string>
+    <string name="feedback_sync_complete">تمت مزامنة المجلد السحابي</string>
+    <string name="feedback_sync_local_only">تتطلب المزامنة السحابية تسجيل الدخول واتصال بالإنترنت</string>
+</resources>
