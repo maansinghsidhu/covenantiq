@@ -73,6 +73,9 @@ interface CovenantDao {
     @Query("SELECT * FROM checklist_steps ORDER BY sortOrder ASC")
     fun observeAllChecklistSteps(): Flow<List<ChecklistStepEntity>>
 
+    @Query("SELECT * FROM checklist_steps ORDER BY sortOrder ASC")
+    suspend fun getAllChecklistStepsOnce(): List<ChecklistStepEntity>
+
     @Query("SELECT * FROM checklist_steps WHERE caseId = :caseId ORDER BY sortOrder ASC")
     suspend fun getChecklistForCase(caseId: String): List<ChecklistStepEntity>
 

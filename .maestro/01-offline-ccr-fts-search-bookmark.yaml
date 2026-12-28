@@ -1,0 +1,39 @@
+appId: com.northfield.covenantiq
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: "card_rule_sec-oak-402"
+    timeout: 15000
+- tapOn:
+    id: "input_rule_search"
+- inputText: "solar"
+- hideKeyboard
+- extendedWaitUntil:
+    visible:
+      id: "card_rule_sec-oak-702"
+    timeout: 10000
+- tapOn:
+    id: "btn_bookmark_sec-oak-702"
+- tapOn:
+    id: "btn_clear_search"
+- tapOn:
+    id: "chip_bookmarked_only"
+- extendedWaitUntil:
+    visible:
+      id: "card_rule_sec-oak-702"
+    timeout: 10000
+- tapOn:
+    id: "card_rule_sec-oak-702"
+- extendedWaitUntil:
+    visible:
+      id: "input_homeowner_note"
+    timeout: 10000
+- tapOn:
+    id: "input_homeowner_note"
+- inputText: "Confirmed flush-mount rail clearance"
+- hideKeyboard
+- tapOn:
+    id: "btn_save_note"
+- takeScreenshot: 01-rule-deck-search

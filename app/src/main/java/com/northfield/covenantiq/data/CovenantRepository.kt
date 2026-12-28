@@ -23,6 +23,7 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
+import java.io.ByteArrayOutputStream
 import java.time.LocalDate
 import java.util.UUID
 
@@ -161,11 +162,22 @@ class CovenantRepository(
             val resolver = context.contentResolver
             val fileName = uri.lastPathSegment?.substringAfterLast('/') ?: "imported_ccr.pdf"
             val bytes = resolver.openInputStream(uri)?.use { stream ->
-                val raw = stream.readBytes()
-                require(raw.size <= PdfCcrExtractor.MAX_IMPORT_BYTES) {
-                    "Document exceeds 25 MB limit"
+                val out = ByteArrayOutputStream()
+                val buffer = ByteArray(8192)
+                var total = 0
+                var overflow = false
+                while (!overflow) {
+                    val read = stream.read(buffer)
+                    if (read <= 0) break
+                    total += read
+                    if (total > PdfCcrExtractor.MAX_IMPORT_BYTES) {
+                        overflow = true
+                    } else {
+                        out.write(buffer, 0, read)
+                    }
                 }
-                raw
+                require(!overflow) { "Document exceeds 25 MB limit" }
+                out.toByteArray()
             } ?: error("Unable to open selected document")
 
             val extracted = PdfCcrExtractor.extractSectionsFromBytes(propertyId, fileName, bytes)
@@ -188,6 +200,10 @@ class CovenantRepository(
                 createdEpochMs = System.currentTimeMillis(),
             ),
         )
+    }
+
+    suspend fun getAllChecklistStepsOnce(): List<ChecklistStep> = withContext(Dispatchers.IO) {
+        dao.getAllChecklistStepsOnce().map { it.toDomain() }
     }
 
     suspend fun getSnapshotForSync(): Triple<List<PropertyBinder>, List<CcrSection>, List<ComplianceCase>> =

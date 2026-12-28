@@ -3,7 +3,7 @@
 **Tanggal Efektif:** 28 Desember 2026  
 **Pengembang:** Northfield Software LTD (Maani Singh)  
 **Alamat:** 89 Queens Head Road, Birmingham, UK  
-**Kontak:** maanindersinghsidhu@gmail.com  
+**Kontak:** support@northfieldsoftware.co.uk  
 
 ## 1. Arsitektur Offline-First
 CovenantIQ menyimpan dokumen CC&R HOA, bookmark aturan, catatan pemilik rumah, linimasa pemulihan, dan checklist kepatuhan secara lokal di perangkat Anda menggunakan Room SQLite.

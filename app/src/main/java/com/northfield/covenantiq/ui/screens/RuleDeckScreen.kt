@@ -107,7 +107,26 @@ fun RuleDeckScreen(
                 .padding(horizontal = 16.dp),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
-            RuleCategory.entries.forEach { cat ->
+            FilterChip(
+                selected = state.selectedCategory == RuleCategory.ALL && !state.bookmarkedOnly,
+                onClick = {
+                    onSelectCategory(RuleCategory.ALL)
+                    if (state.bookmarkedOnly) onToggleBookmarkedOnly()
+                },
+                label = { Text(stringResource(RuleCategory.ALL.labelResId)) },
+                modifier = Modifier
+                    .heightIn(min = 48.dp)
+                    .testTag("chip_cat_${RuleCategory.ALL.key}"),
+            )
+            FilterChip(
+                selected = state.bookmarkedOnly,
+                onClick = onToggleBookmarkedOnly,
+                label = { Text(stringResource(R.string.filter_bookmarked_only)) },
+                modifier = Modifier
+                    .heightIn(min = 48.dp)
+                    .testTag("chip_bookmarked_only"),
+            )
+            RuleCategory.entries.filter { it != RuleCategory.ALL }.forEach { cat ->
                 FilterChip(
                     selected = state.selectedCategory == cat,
                     onClick = { onSelectCategory(cat) },
@@ -117,29 +136,25 @@ fun RuleDeckScreen(
                         .testTag("chip_cat_${cat.key}"),
                 )
             }
-            FilterChip(
-                selected = state.bookmarkedOnly,
-                onClick = onToggleBookmarkedOnly,
-                label = { Text(stringResource(R.string.filter_bookmarked_only)) },
-                modifier = Modifier
-                    .heightIn(min = 48.dp)
-                    .testTag("chip_bookmarked_only"),
-            )
         }
 
-        Row(
+        Column(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 16.dp, vertical = 6.dp),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically,
+            verticalArrangement = Arrangement.spacedBy(6.dp),
         ) {
             Text(
                 text = stringResource(R.string.rule_count_format, state.filteredSections.size),
                 style = MonoTabularTextStyle.copy(color = MaterialTheme.colorScheme.onSurfaceVariant),
                 modifier = Modifier.testTag("txt_rule_count"),
             )
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .horizontalScroll(rememberScrollState()),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
                 OutlinedButton(
                     onClick = onImportDocument,
                     modifier = Modifier

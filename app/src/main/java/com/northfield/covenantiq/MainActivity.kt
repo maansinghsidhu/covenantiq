@@ -28,6 +28,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.ArrowDropDown
 import androidx.compose.material.icons.outlined.Settings
@@ -201,12 +202,14 @@ fun CovenantRootScreen(
                         onClick = { showPropertyPicker = true },
                         modifier = Modifier
                             .heightIn(min = 48.dp)
+                            .widthIn(max = 172.dp)
                             .testTag("tag_property_selector"),
                     ) {
                         Text(
                             text = activePropName.take(18),
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.weight(1f, fill = false),
                         )
                         Spacer(Modifier.width(4.dp))
                         Icon(
@@ -247,7 +250,7 @@ fun CovenantRootScreen(
                         ) {
                             Text(
                                 text = stringResource(labelRes),
-                                maxLines = 1,
+                                maxLines = 2,
                                 overflow = TextOverflow.Ellipsis,
                             )
                         }

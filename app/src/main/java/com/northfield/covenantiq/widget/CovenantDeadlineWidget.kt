@@ -81,7 +81,7 @@ class CovenantDeadlineWidget : GlanceAppWidget() {
                 Text(
                     text = statusLine,
                     style = TextStyle(
-                        color = ColorProvider(Color(0xFFB45309)),
+                        color = ColorProvider(Color(0xFF9A4306)),
                         fontSize = 12.sp,
                         fontWeight = FontWeight.Bold,
                     ),

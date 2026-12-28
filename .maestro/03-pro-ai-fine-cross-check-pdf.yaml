@@ -1,0 +1,48 @@
+appId: com.northfield.covenantiq
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: "btn_settings"
+    timeout: 15000
+- tapOn:
+    id: "btn_settings"
+- extendedWaitUntil:
+    visible:
+      id: "switch_pro_preview"
+    timeout: 10000
+- tapOn:
+    id: "switch_pro_preview"
+- pressKey: back
+- tapOn:
+    id: "tab_ai_binder"
+- extendedWaitUntil:
+    visible:
+      id: "btn_load_sample_notice"
+    timeout: 10000
+- tapOn:
+    id: "btn_load_sample_notice"
+- tapOn:
+    id: "btn_analyze_notice"
+- extendedWaitUntil:
+    visible:
+      id: "card_ai_result"
+    timeout: 15000
+- scrollUntilVisible:
+    element:
+      id: "btn_copy_board_letter"
+    direction: DOWN
+    timeout: 15000
+- assertVisible:
+    id: "btn_copy_board_letter"
+- tapOn:
+    id: "btn_copy_board_letter"
+- scrollUntilVisible:
+    element:
+      id: "btn_binder_export_pdf"
+    direction: DOWN
+    timeout: 15000
+- assertVisible:
+    id: "btn_binder_export_pdf"
+- takeScreenshot: 03-pro-ai-examiner
