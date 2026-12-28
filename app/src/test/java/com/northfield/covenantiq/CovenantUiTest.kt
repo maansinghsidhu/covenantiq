@@ -2,10 +2,12 @@ package com.northfield.covenantiq
 
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.test.core.app.ApplicationProvider
@@ -47,7 +49,9 @@ class CovenantUiTest {
         composeRule.waitUntil(timeoutMillis = 5000) {
             composeRule.onAllNodesWithTag("canvas_compliance_timeline").fetchSemanticsNodes().isNotEmpty()
         }
+        composeRule.onNodeWithTag("list_compliance").performScrollToNode(hasTestTag("btn_day_30"))
         composeRule.onNodeWithTag("btn_day_30").performClick()
+        composeRule.onNodeWithTag("list_compliance").performScrollToNode(hasTestTag("txt_timeline_fine"))
         composeRule.onNodeWithTag("txt_timeline_fine").assertIsDisplayed()
     }
 

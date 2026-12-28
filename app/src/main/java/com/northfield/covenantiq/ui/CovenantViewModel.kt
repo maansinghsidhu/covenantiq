@@ -71,7 +71,7 @@ data class CovenantUiState(
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
-class CovenantViewModel @JvmOverloads constructor(
+class CovenantViewModel(
     application: Application,
 ) : AndroidViewModel(application) {
 
