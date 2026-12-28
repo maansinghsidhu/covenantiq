@@ -194,29 +194,10 @@ class PlayBillingManager(
         val validSkus = setOf(SKU_MONTHLY, SKU_YEARLY, SKU_LIFETIME)
 
         for (purchase in purchases) {
-            val matchesPro = purchase.products.any { it in validSkus }
-            if (!matchesPro) continue
-
-            when (purchase.purchaseState) {
-                Purchase.PurchaseState.PURCHASED -> {
-                    if (!purchase.isAcknowledged) {
-                        val ack = billingClient.acknowledgePurchase(
-                            AcknowledgePurchaseParams.newBuilder()
-                                .setPurchaseToken(purchase.purchaseToken)
-                                .build(),
-                        )
-                        if (ack.responseCode == BillingResponseCode.OK) {
-                            hasActivePro = true
-                        }
-                    } else {
-                        hasActivePro = true
-                    }
-                }
-                Purchase.PurchaseState.PENDING -> {
-                    hasPending = true
-                }
-                else -> Unit
-            }
+            if (purchase.products.none { it in validSkus }) continue
+            val (active, pending) = resolvePurchaseState(purchase)
+            if (active) hasActivePro = true
+            if (pending) hasPending = true
         }
 
         prefsRepo.setBillingProActive(hasActivePro)
@@ -230,6 +211,26 @@ class PlayBillingManager(
                     else -> null
                 },
             )
+        }
+    }
+
+    private suspend fun resolvePurchaseState(purchase: Purchase): Pair<Boolean, Boolean> {
+        return when (purchase.purchaseState) {
+            Purchase.PurchaseState.PURCHASED -> {
+                val ok = if (purchase.isAcknowledged) {
+                    true
+                } else {
+                    val ack = billingClient.acknowledgePurchase(
+                        AcknowledgePurchaseParams.newBuilder()
+                            .setPurchaseToken(purchase.purchaseToken)
+                            .build(),
+                    )
+                    ack.responseCode == BillingResponseCode.OK
+                }
+                ok to false
+            }
+            Purchase.PurchaseState.PENDING -> false to true
+            else -> false to false
         }
     }
 }

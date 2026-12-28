@@ -94,32 +94,38 @@ class CovenantRepository(
         dao.setChecklistStepDone(stepId, isDone)
     }
 
-    suspend fun createComplianceCase(
-        propertyId: String,
-        title: String,
-        citedSection: String,
-        caseType: ComplianceCaseType,
-        cureWindowDays: Int,
-        dailyFineUsd: Int,
-    ): ComplianceCase = withContext(Dispatchers.IO) {
+    data class NewCaseRequest(
+        val propertyId: String,
+        val title: String,
+        val citedSection: String,
+        val caseType: ComplianceCaseType,
+        val cureWindowDays: Int,
+        val dailyFineUsd: Int,
+    )
+
+    suspend fun createComplianceCase(request: NewCaseRequest): ComplianceCase = withContext(Dispatchers.IO) {
         val id = "case-${UUID.randomUUID().toString().take(8)}"
-        val safeCure = cureWindowDays.coerceIn(3, 90)
+        val safeCure = request.cureWindowDays.coerceIn(3, 90)
         val newCase = ComplianceCase(
             id = id,
-            propertyId = propertyId,
-            title = title.trim(),
-            citedSection = citedSection.trim().ifBlank { "§9.03" },
-            caseType = caseType,
+            propertyId = request.propertyId,
+            title = request.title.trim(),
+            citedSection = request.citedSection.trim().ifBlank { "§9.03" },
+            caseType = request.caseType,
             startEpochDay = LocalDate.now().toEpochDay(),
             cureWindowDays = safeCure,
             hearingDayOffset = safeCure + 4,
-            dailyFineUsd = if (caseType == ComplianceCaseType.ARC_REVIEW) 0 else dailyFineUsd.coerceIn(0, 500),
-            maxFineUsd = if (caseType == ComplianceCaseType.ARC_REVIEW) 0 else 1500,
+            dailyFineUsd = if (request.caseType == ComplianceCaseType.ARC_REVIEW) {
+                0
+            } else {
+                request.dailyFineUsd.coerceIn(0, 500)
+            },
+            maxFineUsd = if (request.caseType == ComplianceCaseType.ARC_REVIEW) 0 else 1500,
             notes = "",
         )
         dao.upsertCase(ComplianceCaseEntity.fromDomain(newCase))
 
-        val defaultSteps = if (caseType == ComplianceCaseType.ARC_REVIEW) {
+        val defaultSteps = if (request.caseType == ComplianceCaseType.ARC_REVIEW) {
             listOf(
                 "Archive certified submission receipt locking Day 0",
                 "Attach color swatches, site diagram & contractor specs",

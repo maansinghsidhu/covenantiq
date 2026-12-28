@@ -66,12 +66,14 @@ class FineCrossExaminerAndRepoTest {
     fun `create case seeds checklist steps and delete removes them`() = runTest {
         repo.ensureSeeded()
         val created = repo.createComplianceCase(
-            propertyId = CovenantSampleCorpus.DEFAULT_PROPERTY_ID,
-            title = "RV Driveway Notice",
-            citedSection = "§4.02",
-            caseType = ComplianceCaseType.VIOLATION_CURE,
-            cureWindowDays = 14,
-            dailyFineUsd = 25,
+            CovenantRepository.NewCaseRequest(
+                propertyId = CovenantSampleCorpus.DEFAULT_PROPERTY_ID,
+                title = "RV Driveway Notice",
+                citedSection = "§4.02",
+                caseType = ComplianceCaseType.VIOLATION_CURE,
+                cureWindowDays = 14,
+                dailyFineUsd = 25,
+            ),
         )
         val steps = repo.observeAllChecklistSteps().first().filter { it.caseId == created.id }
         assertEquals(3, steps.size)

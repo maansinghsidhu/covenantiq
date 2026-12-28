@@ -306,12 +306,14 @@ class CovenantViewModel @JvmOverloads constructor(
         if (title.isBlank()) return
         viewModelScope.launch {
             val created = repo.createComplianceCase(
-                propertyId = uiState.value.activePropertyId,
-                title = title,
-                citedSection = citedSection,
-                caseType = caseType,
-                cureWindowDays = cureWindowDays,
-                dailyFineUsd = dailyFineUsd,
+                com.northfield.covenantiq.data.CovenantRepository.NewCaseRequest(
+                    propertyId = uiState.value.activePropertyId,
+                    title = title,
+                    citedSection = citedSection,
+                    caseType = caseType,
+                    cureWindowDays = cureWindowDays,
+                    dailyFineUsd = dailyFineUsd,
+                ),
             )
             activeCaseIdFlow.value = created.id
             activeTabFlow.value = CovenantTab.COMPLIANCE

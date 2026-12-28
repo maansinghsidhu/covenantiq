@@ -41,7 +41,9 @@ object CovenantSampleCorpus {
         ),
     )
 
-    fun sections(): List<CcrSectionEntity> = listOf(
+    fun sections(): List<CcrSectionEntity> = oakridgeSections() + regionalPropertySections()
+
+    private fun oakridgeSections(): List<CcrSectionEntity> = listOf(
         CcrSectionEntity(
             id = "sec-oak-402",
             propertyId = DEFAULT_PROPERTY_ID,
@@ -177,6 +179,9 @@ object CovenantSampleCorpus {
             homeownerNote = "",
             isBookmarked = false,
         ),
+    )
+
+    private fun regionalPropertySections(): List<CcrSectionEntity> = listOf(
         CcrSectionEntity(
             id = "sec-cedar-401",
             propertyId = "prop-cedarcrest",

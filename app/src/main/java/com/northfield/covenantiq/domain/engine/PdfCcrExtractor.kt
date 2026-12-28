@@ -62,13 +62,13 @@ object PdfCcrExtractor {
 
         // Decompress FlateDecode streams safely
         val streamRegex = Regex("stream\\r?\\n(.*?)\\r?\\nendstream", RegexOption.DOT_MATCHES_ALL)
-        var streamCount = 0
-        for (match in streamRegex.findAll(rawLatin)) {
-            if (++streamCount > 400) break
+        streamRegex.findAll(rawLatin).take(400).forEach { match ->
             val streamBytes = match.groupValues[1].toByteArray(Charsets.ISO_8859_1)
-            val inflated = tryInflate(streamBytes) ?: continue
-            val decoded = inflated.toString(Charsets.ISO_8859_1)
-            appendPdfTextOperators(decoded, extracted)
+            val inflated = tryInflate(streamBytes)
+            if (inflated != null) {
+                val decoded = inflated.toString(Charsets.ISO_8859_1)
+                appendPdfTextOperators(decoded, extracted)
+            }
         }
 
         return extracted.toString()
@@ -84,13 +84,14 @@ object PdfCcrExtractor {
             val out = ByteArrayOutputStream()
             val buffer = ByteArray(4096)
             var total = 0
-            while (!inflater.finished() && total < 2 * 1024 * 1024) {
+            var stalled = false
+            while (!inflater.finished() && !stalled && total < 2 * 1024 * 1024) {
                 val count = inflater.inflate(buffer)
-                if (count == 0) {
-                    if (inflater.needsInput() || inflater.needsDictionary()) break
-                } else {
+                if (count > 0) {
                     out.write(buffer, 0, count)
                     total += count
+                } else {
+                    stalled = inflater.needsInput() || inflater.needsDictionary()
                 }
             }
             if (total > 0) out.toByteArray() else null

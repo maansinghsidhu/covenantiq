@@ -9,31 +9,34 @@ plugins {
 }
 
 val keystorePropsFile = rootProject.file("keystore.properties")
-val keystoreProps = Properties().apply {
-    if (keystorePropsFile.exists()) {
-        keystorePropsFile.inputStream().use { load(it) }
+val keystoreProps =
+    Properties().apply {
+        if (keystorePropsFile.exists()) {
+            keystorePropsFile.inputStream().use { load(it) }
+        }
     }
-}
 
 val envKeystorePath = System.getenv("PLAY_KEYSTORE_PATH")?.takeIf { it.isNotBlank() }
 val envKeystorePass = System.getenv("PLAY_KEYSTORE_PASSWORD")?.takeIf { it.isNotBlank() }
 val envKeyAlias = System.getenv("PLAY_KEY_ALIAS")?.takeIf { it.isNotBlank() }
 val envKeyPass = System.getenv("PLAY_KEY_PASSWORD")?.takeIf { it.isNotBlank() }
 
-val resolvedStoreFile = when {
-    envKeystorePath != null -> file(envKeystorePath)
-    keystoreProps.getProperty("storeFile") != null -> rootProject.file(keystoreProps.getProperty("storeFile"))
-    else -> null
-}
+val resolvedStoreFile =
+    when {
+        envKeystorePath != null -> file(envKeystorePath)
+        keystoreProps.getProperty("storeFile") != null -> rootProject.file(keystoreProps.getProperty("storeFile"))
+        else -> null
+    }
 val resolvedStorePass = envKeystorePass ?: keystoreProps.getProperty("storePassword")
 val resolvedKeyAlias = envKeyAlias ?: keystoreProps.getProperty("keyAlias")
 val resolvedKeyPass = envKeyPass ?: keystoreProps.getProperty("keyPassword")
 
-val hasReleaseSigning = resolvedStoreFile != null &&
-    resolvedStoreFile.exists() &&
-    !resolvedStorePass.isNullOrBlank() &&
-    !resolvedKeyAlias.isNullOrBlank() &&
-    !resolvedKeyPass.isNullOrBlank()
+val hasReleaseSigning =
+    resolvedStoreFile != null &&
+        resolvedStoreFile.exists() &&
+        !resolvedStorePass.isNullOrBlank() &&
+        !resolvedKeyAlias.isNullOrBlank() &&
+        !resolvedKeyPass.isNullOrBlank()
 
 android {
     namespace = "com.northfield.covenantiq"
